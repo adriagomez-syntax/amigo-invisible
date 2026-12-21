@@ -1,0 +1,33 @@
+import express from "express"
+import cors from "cors"
+import { logger } from "./middleware/logger.middleware"
+import { errorHandler } from "./middleware/error.middleware"
+import { getPostgresPool } from "./pool.postgres"
+import router from "./invisible/invisible.routes"
+import { requireApiKey } from "./middleware/auth.middleware"
+
+const app = express()
+app.use(express.json())
+app.use(cors({
+	origin: "http://localhost:5173",
+    methods: ["GET", "POST", "DELETE"],
+    credentials: true
+}))
+
+app.use(logger)
+
+app.get("/", (_, res) => res.status(200).json({ message: "Welcome message!" }))
+app.get("/health", (_, res) => {
+	res.status(200).json({ status: "ok" })
+})
+
+app.use("/invisible", requireApiKey, router)
+
+app.use(errorHandler)
+
+process.once("SIGINT", async () => {
+    await getPostgresPool().end()
+	process.exitCode = 0
+})
+
+export default app
