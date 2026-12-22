@@ -1,12 +1,12 @@
-const API_BASE_URL = "http://localhost:3000"
-const API_KEY = import.meta.env.API_KEY as string
+const API_BASE_URL = "/api"
+//const API_KEY = import.meta.env.API_KEY as string
 
 export async function getAssignment(participantId: string, signal?: AbortSignal): Promise<string> {
 	const response = await fetch(`${API_BASE_URL}/invisible/${encodeURIComponent(participantId)}`, {
 		method: "GET",
 		headers: {
 			"Content-Type": "application/json",
-			"x-api-key": API_KEY,
+			//"x-api-key": API_KEY,
 		},
 		signal
 	})
@@ -29,7 +29,7 @@ export async function createGroup(names: string[], signal?: AbortSignal): Promis
 		method: "POST",
 		headers: {
 			"Content-Type": "application/json",
-			"x-api-key": API_KEY,
+			//"x-api-key": API_KEY,
 		},
 		credentials: "include",
 		body: JSON.stringify(names),
@@ -55,7 +55,7 @@ export async function getParticipants(groupId: string, signal?: AbortSignal): Pr
 			method: "GET",
 			headers: {
 				"Content-Type": "application/json",
-				"x-api-key": API_KEY,
+				//"x-api-key": API_KEY,
 			},
 			credentials: "include",
 			signal,
@@ -81,7 +81,7 @@ export async function deleteDraw(groupId: string, signal?: AbortSignal): Promise
 			method: "DELETE",
 			headers: {
 				"Content-Type": "application/json",
-				"x-api-key": API_KEY,
+				//"x-api-key": API_KEY,
 			},
 			credentials: "include",
 			signal,

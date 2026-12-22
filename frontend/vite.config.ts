@@ -6,4 +6,13 @@ import { defineConfig } from 'vite'
 export default defineConfig({
 	plugins: [react(), tailwindcss()],
 	envPrefix: ["VITE_", "API_"],
+	server: {
+		proxy: {
+			"/api": {
+				target: "http://api:3000",
+				changeOrigin: true,
+				rewrite: (path) => path.replace(/^\/api/, ""),
+			},
+		},
+	}
 })

@@ -1,20 +1,23 @@
 services:
   frontend:
-    build: ./frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.prod
     container_name: invisible-frontend
+    restart: always
     ports:
-      - "5173:5173"
+      - "80:80"
     depends_on:
       - api
-    env_file:
-      - .env
+    #env_file:
+    #  - .env
 
   api:
     container_name: invisible-api
     build: ./backend
     restart: always
-    ports:
-      - "3000:3000"
+    expose:
+      - "3000"
     depends_on: 
       db:
         condition: service_healthy
