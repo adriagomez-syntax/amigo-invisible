@@ -26,6 +26,108 @@
 		"adminLink": "Acceder al panel de administración",
 		"termsNotice": "Al utilizar esta aplicación, confirmas que has podido consultar nuestros <1>Términos y condiciones</1> y nuestra <2>Política de privacidad</2>."
 	},
+	"admin": {
+		"checking": "Comprobando sesión...",
+		"login": {
+			"title": "Administración",
+			"subtitle": "Introduce la contraseña de administrador para acceder al panel de gestión.",
+			"passwordLabel": "Contraseña",
+			"passwordPlaceholder": "Introduce tu contraseña",
+			"showPassword": "Mostrar contraseña",
+			"hidePassword": "Ocultar contraseña",
+			"submit": "Acceder al panel",
+			"submitting": "Verificando...",
+			"securityNote": "Acceso restringido exclusivamente al administrador.",
+			"errors": {
+				"invalidPassword": "La contraseña introducida no es correcta.",
+				"generic": "No se ha podido iniciar sesión. Inténtalo de nuevo."
+			}
+		},
+		"dashboard": {
+			"eyebrow": "Panel de control",
+			"title": "Administración",
+			"subtitle": "Gestiona tus sorteos de Amigo Invisible desde un único lugar.",
+			"logout": "Cerrar sesión",
+			"loggingOut": "Cerrando sesión...",
+			"logoutError": "No se ha podido cerrar la sesión. Inténtalo de nuevo.",
+			"sections": {
+				"create": {
+					"title": "Crear sorteo",
+					"subtitle": "Añade a todas las personas que participarán en el Amigo Invisible.",
+					"description": "Organiza un nuevo Amigo Invisible y añade sus participantes.",
+					"nameLabel": "Nombre del participante",
+					"namePlaceholder": "Introduce un nombre o mote",
+					"addParticipant": "Añadir",
+					"participantsTitle": "Participantes",
+					"participantCount": "{{count}} participantes",
+					"emptyParticipants": "Todavía no has añadido participantes.",
+					"removeParticipant": "Eliminar a {{name}}",
+					"submit": "Crear sorteo",
+					"creating": "Creando sorteo...",
+					"minimumParticipants": "Necesitas al menos dos participantes para crear un sorteo.",
+					"errors": {
+						"emptyName": "Introduce un nombre antes de añadirlo.",
+						"duplicateName": "Este nombre ya está en la lista.",
+						"createFailed": "No se ha podido crear el sorteo. Comprueba tu sesión e inténtalo de nuevo.",
+						"copyFailed": "No se ha podido copiar al portapapeles.",
+						"shareFailed": "No se ha podido compartir el enlace."
+					},
+					"success": {
+						"title": "¡Sorteo creado!",
+						"subtitle": "El sorteo se ha creado correctamente. Copia y distribuye los enlaces de forma privada.",
+						"groupId": "Identificador del sorteo",
+						"groupIdDescription": "Guarda este identificador para poder consultar o gestionar el sorteo.",
+						"copyGroupId": "Copiar ID",
+						"copied": "¡Copiado!",
+						"participantsTitle": "Enlaces de los participantes",
+						"participantsDescription": "Cada persona debe recibir únicamente su propio enlace. Quien tenga el enlace podrá consultar la asignación correspondiente.",
+						"copyLink": "Copiar enlace",
+						"shareLink": "Compartir enlace",
+						"copyAll": "Copiar todos los enlaces",
+						"newDraw": "Crear otro sorteo"
+					},
+					"shareTitle": "Amigo Invisible",
+					"shareText": "Consulta tu asignación del Amigo Invisible, {{name}}."
+				},
+				"participants": {
+					"title": "Consultar participantes",
+					"subtitle": "Introduce el identificador de un sorteo para consultar sus participantes y comprobar quién ha visto su asignación.",
+					"description": "Consulta los participantes y el estado de sus asignaciones.",
+					"drawIdLabel": "Identificador del sorteo",
+					"drawIdPlaceholder": "Introduce el ID del sorteo",
+					"search": "Buscar sorteo",
+					"searching": "Buscando...",
+					"resultsTitle": "Participantes del sorteo",
+					"participantCount": "{{count}} participantes",
+					"empty": "No se han encontrado participantes en este sorteo.",
+					"checked": "Ha consultado su asignación",
+					"notChecked": "Todavía no ha consultado su asignación",
+					"errors": {
+						"searchFailed": "No se ha podido consultar el sorteo. Comprueba el identificador e inténtalo de nuevo."
+					}
+				},
+				"delete": {
+					"title": "Eliminar sorteo",
+					"subtitle": "Elimina un sorteo introduciendo su identificador.",
+					"description": "Elimina un sorteo completo cuando ya no lo necesites.",
+					"warning": "Esta acción es irreversible. Se eliminarán el sorteo y sus participantes. No podrás recuperar sus asignaciones.",
+					"drawIdLabel": "Identificador del sorteo",
+					"drawIdPlaceholder": "Introduce el ID del sorteo",
+					"submit": "Eliminar sorteo",
+					"confirmButton": "Confirmar eliminación",
+					"confirmation": "¿Estás seguro de que quieres eliminar el sorteo {{id}}?",
+					"cancel": "Cancelar",
+					"deleting": "Eliminando...",
+					"success": "El sorteo se ha eliminado correctamente.",
+					"newDeletion": "Eliminar otro sorteo",
+					"errors": {
+						"notFound": "No se ha encontrado ningún sorteo con ese identificador.",
+						"generic": "No se ha podido eliminar el sorteo. Inténtalo de nuevo."
+					}
+				}
+			}
+		}
+	},
 	"assignment": {
 		"loadingTitle": "Preparando tu sorpresa",
 		"successTitle": "¡Ya tenemos tu regalo!",

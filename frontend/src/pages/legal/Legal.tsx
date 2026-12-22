@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { FaArrowLeft, FaEnvelope } from "react-icons/fa"
+import { FaArrowLeft, FaEnvelope, FaStar } from "react-icons/fa"
 import { Link } from "react-router"
 
 export default function Legal() {
@@ -23,9 +23,9 @@ export default function Legal() {
 			<article className="w-full max-w-3xl mx-auto">
 				<header className="text-center mb-12">
 					<div className="flex justify-center items-center gap-4 mb-5 text-accent-1">
-						<span className="w-12 border-t border-current/50" />
-						<span className="text-xs">✦</span>
-						<span className="w-12 border-t border-current/50" />
+						<span className="w-12 border-t border-accent-1/50" />
+						<FaStar size={ 9 } />
+						<span className="w-12 border-t border-accent-1/50" />
 					</div>
 					<h1 className="font-secondary text-4xl sm:text-5xl font-medium text-primary">
 						{ t("legalNotice.title") }

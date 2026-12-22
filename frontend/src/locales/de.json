@@ -27,6 +27,108 @@
 		"adminLink": "Zum Administrationsbereich",
 		"termsNotice": "Mit der Nutzung dieser Anwendung bestätigst du, dass du unsere <1>AGB</1> und unsere <2>Datenschutz</2> einsehen konntest."
 	},
+	"admin": {
+		"checking": "Sitzung wird überprüft...",
+		"login": {
+			"title": "Administration",
+			"subtitle": "Gib das Administratorpasswort ein, um auf das Verwaltungsdashboard zuzugreifen.",
+			"passwordLabel": "Passwort",
+			"passwordPlaceholder": "Gib dein Passwort ein",
+			"showPassword": "Passwort anzeigen",
+			"hidePassword": "Passwort ausblenden",
+			"submit": "Dashboard öffnen",
+			"submitting": "Wird überprüft...",
+			"securityNote": "Der Zugriff ist ausschließlich dem Administrator vorbehalten.",
+			"errors": {
+				"invalidPassword": "Das eingegebene Passwort ist nicht korrekt.",
+				"generic": "Die Anmeldung ist fehlgeschlagen. Bitte versuche es erneut."
+			}
+		},
+		"dashboard": {
+			"eyebrow": "Dashboard",
+			"title": "Verwaltung",
+			"subtitle": "Verwalte deine Wichtelaktionen zentral an einem Ort.",
+			"logout": "Abmelden",
+			"loggingOut": "Abmeldung läuft...",
+			"logoutError": "Die Abmeldung ist fehlgeschlagen. Bitte versuche es erneut.",
+			"sections": {
+				"create": {
+					"title": "Wichtelaktion erstellen",
+					"subtitle": "Füge alle Personen hinzu, die an der Wichtelaktion teilnehmen werden.",
+					"description": "Organisiere eine neue Wichtelaktion und füge die Teilnehmer hinzu.",
+					"nameLabel": "Name des Teilnehmers",
+					"namePlaceholder": "Gib einen Namen oder Spitznamen ein",
+					"addParticipant": "Hinzufügen",
+					"participantsTitle": "Teilnehmer",
+					"participantCount": "{{count}} Teilnehmer",
+					"emptyParticipants": "Du hast noch keine Teilnehmer hinzugefügt.",
+					"removeParticipant": "{{name}} entfernen",
+					"submit": "Wichtelaktion erstellen",
+					"creating": "Wichtelaktion wird erstellt...",
+					"minimumParticipants": "Du benötigst mindestens zwei Teilnehmer, um eine Wichtelaktion zu erstellen.",
+					"errors": {
+						"emptyName": "Gib einen Namen ein, bevor du ihn hinzufügst.",
+						"duplicateName": "Dieser Name steht bereits auf der Liste.",
+						"createFailed": "Die Wichtelaktion konnte nicht erstellt werden. Überprüfe deine Sitzung und versuche es erneut.",
+						"copyFailed": "Der Inhalt konnte nicht in die Zwischenablage kopiert werden.",
+						"shareFailed": "Der Link konnte nicht geteilt werden."
+					},
+					"success": {
+						"title": "Wichtelaktion erstellt!",
+						"subtitle": "Die Wichtelaktion wurde erfolgreich erstellt. Kopiere und verteile die Links vertraulich.",
+						"groupId": "Kennung der Wichtelaktion",
+						"groupIdDescription": "Speichere diese Kennung, um die Wichtelaktion später aufrufen oder verwalten zu können.",
+						"copyGroupId": "ID kopieren",
+						"copied": "Kopiert!",
+						"participantsTitle": "Teilnehmerlinks",
+						"participantsDescription": "Jede Person darf ausschließlich ihren eigenen Link erhalten. Wer über den Link verfügt, kann die zugehörige Zuteilung abrufen.",
+						"copyLink": "Link kopieren",
+						"shareLink": "Link teilen",
+						"copyAll": "Alle Links kopieren",
+						"newDraw": "Weitere Wichtelaktion erstellen"
+					},
+					"shareTitle": "Wichteln",
+					"shareText": "Rufe deine Wichtelzuordnung ab, {{name}}."
+				},
+				"participants": {
+					"title": "Teilnehmer anzeigen",
+					"subtitle": "Gib die Kennung einer Wichtelaktion ein, um die Teilnehmer anzuzeigen und zu überprüfen, wer seine Zuteilung bereits abgerufen hat.",
+					"description": "Zeige die Teilnehmer und den Status ihrer Zuteilungen an.",
+					"drawIdLabel": "Kennung der Wichtelaktion",
+					"drawIdPlaceholder": "Gib die ID der Wichtelaktion ein",
+					"search": "Wichtelaktion suchen",
+					"searching": "Suche läuft...",
+					"resultsTitle": "Teilnehmer der Wichtelaktion",
+					"participantCount": "{{count}} Teilnehmer",
+					"empty": "Für diese Wichtelaktion wurden keine Teilnehmer gefunden.",
+					"checked": "Hat die Zuteilung abgerufen",
+					"notChecked": "Hat die Zuteilung noch nicht abgerufen",
+					"errors": {
+						"searchFailed": "Die Wichtelaktion konnte nicht abgerufen werden. Überprüfe die Kennung und versuche es erneut."
+					}
+				},
+				"delete": {
+					"title": "Wichtelaktion löschen",
+					"subtitle": "Lösche eine Wichtelaktion, indem du ihre Kennung eingibst.",
+					"description": "Lösche eine vollständige Wichtelaktion, wenn du sie nicht mehr benötigst.",
+					"warning": "Diese Aktion ist unwiderruflich. Die Wichtelaktion und ihre Teilnehmer werden gelöscht. Die Zuteilungen können nicht wiederhergestellt werden.",
+					"drawIdLabel": "Kennung der Wichtelaktion",
+					"drawIdPlaceholder": "Gib die ID der Wichtelaktion ein",
+					"submit": "Wichtelaktion löschen",
+					"confirmButton": "Löschung bestätigen",
+					"confirmation": "Möchtest du die Wichtelaktion {{id}} wirklich löschen?",
+					"cancel": "Abbrechen",
+					"deleting": "Wird gelöscht...",
+					"success": "Die Wichtelaktion wurde erfolgreich gelöscht.",
+					"newDeletion": "Weitere Wichtelaktion löschen",
+					"errors": {
+						"notFound": "Es wurde keine Wichtelaktion mit dieser Kennung gefunden.",
+						"generic": "Die Wichtelaktion konnte nicht gelöscht werden. Bitte versuche es erneut."
+					}
+				}
+			}
+		}
+	},
 	"assignment": {
 		"loadingTitle": "Deine Überraschung wird vorbereitet",
 		"successTitle": "Dein Wichtelgeschenk steht fest!",

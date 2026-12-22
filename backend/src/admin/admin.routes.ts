@@ -5,6 +5,6 @@ import { requireAdmin } from "../middleware/auth.middleware";
 const router = Router()
 router.get("/verify", requireAdmin, verifyHandler)
 router.post("/login", loginAdminHandler)
-router.get("/logout", requireAdmin, logoutAdminHandler)
+router.post("/logout", requireAdmin, logoutAdminHandler)
 
 export default router

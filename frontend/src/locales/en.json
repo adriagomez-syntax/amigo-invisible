@@ -27,6 +27,108 @@
 		"adminLink": "Access the administration panel",
 		"termsNotice": "By using this application, you confirm that you have had the opportunity to review our <1>Terms and Conditions</1> and our <2>Privacy Policy</2>."
 	},
+	"admin": {
+		"checking": "Checking session...",
+		"login": {
+			"title": "Administration",
+			"subtitle": "Enter the administrator password to access the management panel.",
+			"passwordLabel": "Password",
+			"passwordPlaceholder": "Enter your password",
+			"showPassword": "Show password",
+			"hidePassword": "Hide password",
+			"submit": "Access dashboard",
+			"submitting": "Verifying...",
+			"securityNote": "Access restricted to the administrator only.",
+			"errors": {
+				"invalidPassword": "The password entered is incorrect.",
+				"generic": "Could not log in. Please try again."
+			}
+		},
+		"dashboard": {
+			"eyebrow": "Dashboard",
+			"title": "Administration",
+			"subtitle": "Manage your Secret Santa draws from a single place.",
+			"logout": "Log out",
+			"loggingOut": "Logging out...",
+			"logoutError": "Could not log out. Please try again.",
+			"sections": {
+				"create": {
+					"title": "Create draw",
+					"subtitle": "Add everyone who will be taking part in the Secret Santa.",
+					"description": "Organise a new Secret Santa and add its participants.",
+					"nameLabel": "Participant name",
+					"namePlaceholder": "Enter a name or nickname",
+					"addParticipant": "Add",
+					"participantsTitle": "Participants",
+					"participantCount": "{{count}} participants",
+					"emptyParticipants": "You haven't added any participants yet.",
+					"removeParticipant": "Remove {{name}}",
+					"submit": "Create draw",
+					"creating": "Creating draw...",
+					"minimumParticipants": "You need at least two participants to create a draw.",
+					"errors": {
+						"emptyName": "Enter a name before adding it.",
+						"duplicateName": "This name is already on the list.",
+						"createFailed": "Could not create the draw. Check your session and try again.",
+						"copyFailed": "Could not copy to the clipboard.",
+						"shareFailed": "Could not share the link."
+					},
+					"success": {
+						"title": "Draw created!",
+						"subtitle": "The draw has been created successfully. Copy and distribute the links privately.",
+						"groupId": "Draw identifier",
+						"groupIdDescription": "Save this identifier so you can view or manage the draw later.",
+						"copyGroupId": "Copy ID",
+						"copied": "Copied!",
+						"participantsTitle": "Participants' links",
+						"participantsDescription": "Each person should only receive their own link. Anyone with the link will be able to view the corresponding assignment.",
+						"copyLink": "Copy link",
+						"shareLink": "Share link",
+						"copyAll": "Copy all links",
+						"newDraw": "Create another draw"
+					},
+					"shareTitle": "Secret Santa",
+					"shareText": "View your Secret Santa assignment, {{name}}."
+				},
+				"participants": {
+					"title": "View participants",
+					"subtitle": "Enter a draw identifier to view its participants and check who has viewed their assignment.",
+					"description": "View the participants and the status of their assignments.",
+					"drawIdLabel": "Draw identifier",
+					"drawIdPlaceholder": "Enter the draw ID",
+					"search": "Find draw",
+					"searching": "Searching...",
+					"resultsTitle": "Draw participants",
+					"participantCount": "{{count}} participants",
+					"empty": "No participants were found in this draw.",
+					"checked": "Has viewed their assignment",
+					"notChecked": "Has not viewed their assignment yet",
+					"errors": {
+						"searchFailed": "Could not retrieve the draw. Check the identifier and try again."
+					}
+				},
+				"delete": {
+					"title": "Delete draw",
+					"subtitle": "Delete a draw by entering its identifier.",
+					"description": "Delete an entire draw when you no longer need it.",
+					"warning": "This action is irreversible. The draw and its participants will be deleted. You will not be able to recover their assignments.",
+					"drawIdLabel": "Draw identifier",
+					"drawIdPlaceholder": "Enter the draw ID",
+					"submit": "Delete draw",
+					"confirmButton": "Confirm deletion",
+					"confirmation": "Are you sure you want to delete draw {{id}}?",
+					"cancel": "Cancel",
+					"deleting": "Deleting...",
+					"success": "The draw has been deleted successfully.",
+					"newDeletion": "Delete another draw",
+					"errors": {
+						"notFound": "No draw was found with that identifier.",
+						"generic": "Could not delete the draw. Please try again."
+					}
+				}
+			}
+		}
+	},
 	"assignment": {
 		"loadingTitle": "Preparing your surprise",
 		"successTitle": "Your gift recipient is ready!",

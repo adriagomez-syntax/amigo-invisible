@@ -26,6 +26,108 @@
 		"adminLink": "Accedeix al panell d'administració",
 		"termsNotice": "En utilitzar aquesta aplicació, confirmes que has pogut consultar els nostres <1>Termes i condicions</1> i la nostra <2>Política de privacitat</2>."
 	},
+	"admin": {
+		"checking": "Comprovant la sessió...",
+		"login": {
+			"title": "Administració",
+			"subtitle": "Introdueix la contrasenya d'administrador per accedir al tauler de gestió.",
+			"passwordLabel": "Contrasenya",
+			"passwordPlaceholder": "Introdueix la teva contrasenya",
+			"showPassword": "Mostrar contrasenya",
+			"hidePassword": "Amagar contrasenya",
+			"submit": "Accedir al tauler",
+			"submitting": "Verificant...",
+			"securityNote": "Accés restringit exclusivament a l'administrador.",
+			"errors": {
+				"invalidPassword": "La contrasenya introduïda no és correcta.",
+				"generic": "No s'ha pogut iniciar la sessió. Torna-ho a provar."
+			}
+		},
+		"dashboard": {
+			"eyebrow": "Tauler de control",
+			"title": "Administració",
+			"subtitle": "Gestiona els teus sortejos d'Amic Invisible des d'un únic lloc.",
+			"logout": "Tancar sessió",
+			"loggingOut": "Tancant sessió...",
+			"logoutError": "No s'ha pogut tancar la sessió. Torna-ho a provar.",
+			"sections": {
+				"create": {
+					"title": "Crear sorteig",
+					"subtitle": "Afegeix totes les persones que participaran en l'Amic Invisible.",
+					"description": "Organitza un nou Amic Invisible i afegeix-hi els participants.",
+					"nameLabel": "Nom del participant",
+					"namePlaceholder": "Introdueix un nom o sobrenom",
+					"addParticipant": "Afegir",
+					"participantsTitle": "Participants",
+					"participantCount": "{{count}} participants",
+					"emptyParticipants": "Encara no has afegit cap participant.",
+					"removeParticipant": "Eliminar {{name}}",
+					"submit": "Crear sorteig",
+					"creating": "Creant sorteig...",
+					"minimumParticipants": "Necessites almenys dos participants per crear un sorteig.",
+					"errors": {
+						"emptyName": "Introdueix un nom abans d'afegir-lo.",
+						"duplicateName": "Aquest nom ja és a la llista.",
+						"createFailed": "No s'ha pogut crear el sorteig. Comprova la sessió i torna-ho a provar.",
+						"copyFailed": "No s'ha pogut copiar al porta-retalls.",
+						"shareFailed": "No s'ha pogut compartir l'enllaç."
+					},
+					"success": {
+						"title": "Sorteig creat!",
+						"subtitle": "El sorteig s'ha creat correctament. Copia i distribueix els enllaços de manera privada.",
+						"groupId": "Identificador del sorteig",
+						"groupIdDescription": "Desa aquest identificador per poder consultar o gestionar el sorteig.",
+						"copyGroupId": "Copiar ID",
+						"copied": "Copiat!",
+						"participantsTitle": "Enllaços dels participants",
+						"participantsDescription": "Cada persona només ha de rebre el seu propi enllaç. Qui tingui l'enllaç podrà consultar l'assignació corresponent.",
+						"copyLink": "Copiar enllaç",
+						"shareLink": "Compartir enllaç",
+						"copyAll": "Copiar tots els enllaços",
+						"newDraw": "Crear un altre sorteig"
+					},
+					"shareTitle": "Amic Invisible",
+					"shareText": "Consulta la teva assignació de l'Amic Invisible, {{name}}."
+				},
+				"participants": {
+					"title": "Consultar participants",
+					"subtitle": "Introdueix l'identificador d'un sorteig per consultar-ne els participants i comprovar qui ha vist la seva assignació.",
+					"description": "Consulta els participants i l'estat de les seves assignacions.",
+					"drawIdLabel": "Identificador del sorteig",
+					"drawIdPlaceholder": "Introdueix l'ID del sorteig",
+					"search": "Cercar sorteig",
+					"searching": "Cercant...",
+					"resultsTitle": "Participants del sorteig",
+					"participantCount": "{{count}} participants",
+					"empty": "No s'han trobat participants en aquest sorteig.",
+					"checked": "Ha consultat la seva assignació",
+					"notChecked": "Encara no ha consultat la seva assignació",
+					"errors": {
+						"searchFailed": "No s'ha pogut consultar el sorteig. Comprova l'identificador i torna-ho a provar."
+					}
+				},
+				"delete": {
+					"title": "Eliminar sorteig",
+					"subtitle": "Elimina un sorteig introduint-ne l'identificador.",
+					"description": "Elimina un sorteig complet quan ja no el necessitis.",
+					"warning": "Aquesta acció és irreversible. S'eliminaran el sorteig i els seus participants. No podràs recuperar les seves assignacions.",
+					"drawIdLabel": "Identificador del sorteig",
+					"drawIdPlaceholder": "Introdueix l'ID del sorteig",
+					"submit": "Eliminar sorteig",
+					"confirmButton": "Confirmar eliminació",
+					"confirmation": "Estàs segur que vols eliminar el sorteig {{id}}?",
+					"cancel": "Cancel·lar",
+					"deleting": "Eliminant...",
+					"success": "El sorteig s'ha eliminat correctament.",
+					"newDeletion": "Eliminar un altre sorteig",
+					"errors": {
+						"notFound": "No s'ha trobat cap sorteig amb aquest identificador.",
+						"generic": "No s'ha pogut eliminar el sorteig. Torna-ho a provar."
+					}
+				}
+			}
+		}
+	},
 	"assignment": {
 		"loadingTitle": "Preparant la teva sorpresa",
 		"successTitle": "Ja tenim el teu regal!",

@@ -93,8 +93,8 @@ export default function Main() {
 									</div>
 									<button
 										type="submit"
-										disabled={ loading }
-										className="christmas-button w-full flex items-center justify-center gap-3 bg-button-bg text-button-text border border-button-border cursor-pointer hover:bg-button-hover px-5 py-3 rounded-sm font-semibold text-sm transition-colors duration-200 active:scale-[0.985] disabled:cursor-not-allowed disabled:pointer-events-none"
+										disabled={ loading || !participantId.trim() }
+										className="christmas-button w-full flex items-center justify-center gap-3 bg-button-bg text-button-text border border-button-border cursor-pointer hover:bg-button-hover px-5 py-3 rounded-sm font-semibold text-sm transition-colors duration-200 active:scale-[0.985] disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none"
 									>
 										{ t("main.submit") }
 										<FaArrowRight size={12} />

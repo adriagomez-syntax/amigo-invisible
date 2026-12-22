@@ -34,7 +34,7 @@
 
 @layer components {
 	.loader {
-		width: 50px;
+		width: 5px;
 		aspect-ratio: 1;
 		border-radius: 50%;
 		background: 
