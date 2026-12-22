@@ -3,7 +3,8 @@ import cors from "cors"
 import { logger } from "./middleware/logger.middleware"
 import { errorHandler } from "./middleware/error.middleware"
 import { getPostgresPool } from "./pool.postgres"
-import router from "./invisible/invisible.routes"
+import routerInvisible from "./invisible/invisible.routes"
+import routerAdmin from "./admin/admin.routes"
 import { requireApiKey } from "./middleware/auth.middleware"
 
 const app = express()
@@ -21,7 +22,8 @@ app.get("/health", (_, res) => {
 	res.status(200).json({ status: "ok" })
 })
 
-app.use("/invisible", requireApiKey, router)
+app.use("/invisible", requireApiKey, routerInvisible)
+app.use("/admin", requireApiKey, routerAdmin)
 
 app.use(errorHandler)
 

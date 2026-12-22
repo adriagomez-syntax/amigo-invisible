@@ -14,6 +14,13 @@ export class NotAllowed extends Error {
 	}
 }
 
+export class AccessDenied extends Error {
+	status = 403
+	constructor() {
+		super("Access denied")
+	}
+}
+
 export class UrlNotFound extends Error {
 	status = 404
 	constructor(req: Request) {

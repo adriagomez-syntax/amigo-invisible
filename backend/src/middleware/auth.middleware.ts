@@ -1,8 +1,8 @@
 import type { Request, Response, NextFunction } from "express"
-import { NotAllowed } from "../utils/errors"
+import jwt from "jsonwebtoken"
+import { AccessDenied, NotAllowed } from "../utils/errors"
 
 const API_KEY = process.env.API_KEY
-const ADMIN_PASS = process.env.ADMIN_PASS
 
 export function requireApiKey(req: Request, _: Response, next: NextFunction) {
 	if (req.headers["x-api-key"] !== API_KEY) throw new NotAllowed("Invalid Api Key!")
@@ -10,6 +10,23 @@ export function requireApiKey(req: Request, _: Response, next: NextFunction) {
 }
 
 export function requireAdmin(req: Request, _: Response, next: NextFunction) {
-	if (req.headers["admin-pass"] !== ADMIN_PASS) throw new NotAllowed("Not an Admin!")
+	const authHeader = req.headers.authorization
+
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+        throw new NotAllowed("Authentication required")
+    }
+
+    const token = authHeader.split(" ")[1];
+    const jwtSecret = process.env.JWT_SECRET;
+
+    if (!jwtSecret) {
+        throw new Error("Authentication configuration missing")
+    }
+
+    const decoded = jwt.verify(token, jwtSecret);
+	if (typeof decoded === "string" || decoded.role !== "admin") {
+		throw new AccessDenied()
+	}
+
 	next()
 }
