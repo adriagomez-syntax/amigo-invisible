@@ -1,0 +1,77 @@
+:root {
+	color-scheme: light;
+
+	--color-primary: #28543F;
+	--color-secondary: #963747;
+	--color-accent-1: #C5A15B;
+	--color-accent-2: #829B79;
+	--color-accent-3: #D8B6A4;
+	--color-text: #30362F;
+
+	/* Surfaces */
+	--color-surface: #FFFCF5;
+	--color-muted: #F1EBDD;
+	--color-border: #D9CEBB;
+
+	/* Buttons */
+	--color-button-bg: #28543F;
+	--color-button-text: #FFFFFF;
+	--color-button-border: #28543F;
+	--color-button-hover: #1D4231;
+
+	/* Background */
+	--color-background: #FFFCF5;
+	--color-background-mid: #F3ECDD;
+	--color-background-dark: #E5DAC6;
+
+	--gift-box-bg: #28543F;
+	--gift-ribbon: #C5A15B;
+	--gift-paper: #FFFCF5;
+	--gift-text: #30362F;
+	--gift-input-bg: #F1EBDD;
+	--gift-input-border: #D9CEBB;
+}
+
+@mixin dark-theme {
+	color-scheme: dark;
+	
+    --color-primary: #A7C6A6;
+    --color-secondary: #D9828C;
+    --color-accent-1: #D9B76F;
+    --color-accent-2: #91AD8B;
+    --color-accent-3: #C99F91;
+    --color-text: #F1EBDD;
+
+    /* Surfaces */
+    --color-surface: #26372E;
+    --color-muted: #34463B;
+    --color-border: #526052;
+
+    /* Buttons */
+    --color-button-bg: #A7C6A6;
+    --color-button-text: #18271D;
+    --color-button-border: #A7C6A6;
+    --color-button-hover: #BDD5B9;
+
+    /* Background */
+    --color-background: #17231D;
+    --color-background-mid: #111B16;
+    --color-background-dark: #0B120E;
+
+	--gift-box-bg: #172B21;
+	--gift-ribbon: #D9B76F;
+	--gift-paper: #26372E;
+	--gift-text: #F1EBDD;
+	--gift-input-bg: #34463B;
+	--gift-input-border: #526052;
+}
+
+@media (prefers-color-scheme: dark) {
+  	:root:not([data-theme]) {
+    	@include dark-theme;
+	}
+}
+
+:root[data-theme="dark"] {
+	@include dark-theme
+}

@@ -1,21 +1,23 @@
 services:
-  #frontend:
-  #  build: ./frontend
-  #  container_name: invisible-frontend
-  #  ports:
-  #    - "5173:5173"
-  #  depends_on:
-  #    - api       # Frontend startet nach dem Backend
+  frontend:
+    build: ./frontend
+    container_name: invisible-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
+    env_file:
+      - .env
 
   api:
     container_name: invisible-api
-    build: ./backend          # Image aus deiner Dockerfile bauen
+    build: ./backend
     restart: always
     ports:
       - "3000:3000"
     depends_on: 
       db:
-        condition: service_healthy            # api startet erst, wenn der db-Container da ist
+        condition: service_healthy
     env_file:
       - .env
     environment:
@@ -30,10 +32,10 @@ services:
       POSTGRES_PASSWORD: ${DB_PASSWORD}
       POSTGRES_DB: ${DB_NAME}
     ports:
-      - ${DB_PORT}:5432                         # localhost:5432 -> Postgres im Container
+      - ${DB_PORT}:5432
     volumes:
-      - pgdata:/var/lib/postgresql/data         # Daten überleben down/up
-      - ./db-init:/docker-entrypoint-initdb.d   # Schema+Seed beim ersten Start
+      - pgdata:/var/lib/postgresql/data
+      - ./db-init:/docker-entrypoint-initdb.d
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
       interval: 10s

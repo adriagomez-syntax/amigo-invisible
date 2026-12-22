@@ -1,0 +1,260 @@
+{
+	"app": {
+		"name": "Amic Invisible",
+		"slogan": "Organitza el teu amic invisible"
+	},
+	"header": {
+		"changeLanguage": "Cambiar l'idioma",
+		"changeTheme": "Cambiar de tema"
+	},
+	"footer": {
+		"copyright": "© {{ year }} Adraios. Tots els drets reservats.",
+		"legal": "Avís legal",
+		"terms": "Termes i condicions",
+		"privacy": "Política de privacitat"
+	},
+	"main": {
+		"title": "El secret està a punt de revelar-se",
+		"description": "Aquest Nadal, algú especial espera el teu regal.",
+		"formTitle": "Qui t'ha tocat?",
+		"formDescription": "Introdueix el teu identificador per descobrir el teu amic invisible.",
+		"participantIdLabel": "ID del participant",
+		"participantIdPlaceholder": "Introdueix el teu ID...",
+		"submit": "Descobreix el meu amic invisible",
+		"privacyNote": "La teva assignació és completament privada.",
+		"adminPrompt": "Organitzes l'amic invisible?",
+		"adminLink": "Accedeix al panell d'administració",
+		"termsNotice": "En utilitzar aquesta aplicació, confirmes que has pogut consultar els nostres <1>Termes i condicions</1> i la nostra <2>Política de privacitat</2>."
+	},
+	"assignment": {
+		"loadingTitle": "Preparant la teva sorpresa",
+		"successTitle": "Ja tenim el teu regal!",
+		"loadingDescription": "Estem descobrint qui serà la persona afortunada...",
+		"revealDescription": "Aquest Nadal tens una missió especial:",
+		"yourPerson": "El teu amic invisible és...",
+		"secretNote": "Recorda mantenir-ho en secret fins a Nadal!",
+		"close": "Tornar",
+		"closeLabel": "Tancar"
+	},
+	"common": {
+		"backToHome": "Tornar a l'inici"
+	},
+	"legalNotice": {
+		"title": "Avís legal",
+		"subtitle": "Informació sobre el titular i les condicions generals d'ús d'aquesta aplicació.",
+		"lastUpdated": "Última actualització: 22 de desembre de 2026",
+		"sections": {
+			"provider": {
+				"title": "1. Informació del titular",
+				"intro": "En compliment de les obligacions d'informació aplicables als serveis digitals a Alemanya, es faciliten les dades identificatives següents del titular d'aquesta aplicació:",
+				"nameLabel": "Titular:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Adreça postal:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt",
+				"emailLabel": "Correu electrònic:",
+				"email": "arakardian@hotmail.com",
+				"phoneLabel": "Telèfon:",
+				"phone": "+34 722 860 333",
+				"countryLabel": "País d'establiment:",
+				"country": "Alemanya"
+			},
+			"purpose": {
+				"title": "2. Objecte de l'aplicació",
+				"paragraphs": [
+					"Aquesta aplicació té com a finalitat facilitar l'organització i la participació en sortejos d'Amic Invisible.",
+					"La persona administradora pot crear sortejos i introduir els noms o sobrenoms de les persones participants. Un cop generat el sorteig, cada participant pot consultar individualment la persona que li ha estat assignada mitjançant l'identificador corresponent.",
+					"L'aplicació també permet a la persona administradora consultar la llista de participants, els seus identificadors i si han accedit a consultar la seva assignació."
+				]
+			},
+			"access": {
+				"title": "3. Accés i condicions d'ús",
+				"paragraphs": [
+					"L'accés a l'aplicació és públic i gratuït. No obstant això, les funcions d'administració i creació de sortejos estan protegides mitjançant credencials d'accés.",
+					"En el moment de publicació d'aquest avís, les credencials d'administració estan sota el control exclusiu del titular de l'aplicació.",
+					"Les persones participants hauran d'utilitzar únicament l'identificador que se'ls hagi facilitat per consultar la seva assignació. Cada usuari es compromet a utilitzar l'aplicació de manera lícita, responsable i d'acord amb la seva finalitat.",
+					"Queda prohibit utilitzar l'aplicació per introduir continguts il·lícits, accedir sense autorització a funcions restringides, alterar sortejos o interferir en el funcionament del servei."
+				]
+			},
+			"responsibility": {
+				"title": "4. Responsabilitat i disponibilitat del servei",
+				"paragraphs": [
+					"El titular procurarà mantenir l'aplicació disponible i en funcionament correcte, però no garanteix que el servei estigui disponible de manera ininterrompuda o lliure d'errors.",
+					"El titular podrà dur a terme tasques de manteniment, actualitzacions, modificacions o interrupcions temporals quan sigui necessari per motius tècnics, de seguretat o de funcionament.",
+					"El titular no serà responsable dels danys derivats d'un ús indegut de l'aplicació per part dels usuaris, sens perjudici de les responsabilitats que no es puguin excloure d'acord amb la legislació aplicable.",
+					"La informació i les assignacions que mostra l'aplicació depenen de les dades introduïdes en crear cada sorteig. El titular no garanteix que els noms, sobrenoms o altres dades introduïdes per la persona administradora siguin correctes."
+				]
+			},
+			"intellectualProperty": {
+				"title": "5. Propietat intel·lectual",
+				"paragraphs": [
+					"Llevat que s'indiqui el contrari, el disseny, l'estructura, el codi, els elements gràfics, els textos i la resta de continguts propis de l'aplicació estan protegits per la normativa aplicable en matèria de propietat intel·lectual i industrial.",
+					"No està permesa la reproducció, distribució, modificació o explotació d'aquests elements sense l'autorització prèvia del seu titular, excepte en els casos permesos legalment."
+				]
+			},
+			"thirdParties": {
+				"title": "6. Serveis de tercers",
+				"paragraphs": [
+					"L'aplicació utilitza serveis d'infraestructura i allotjament proporcionats per Amazon Web Services (AWS) per a la seva publicació i funcionament.",
+					"La infraestructura d'AWS utilitzada per l'aplicació està configurada a la regió eu-north-1 (Europe - Stockholm).",
+					"Els serveis de tercers també es regeixen per les seves pròpies condicions i polítiques. El titular no controla els serveis externs ni en pot garantir la disponibilitat permanent."
+				]
+			},
+			"privacy": {
+				"title": "7. Protecció de dades personals",
+				"paragraphs": [
+					"L'ús de l'aplicació pot implicar el tractament de dades personals, com ara identificadors de participants i noms o sobrenoms introduïts per organitzar els sortejos.",
+					"La informació detallada sobre les dades tractades, les finalitats, la base jurídica, els terminis de conservació, els destinataris i els drets de les persones usuàries es troba a la Política de privacitat.",
+					"Pots consultar la informació sobre el tractament de dades a la nostra Política de privacitat."
+				],
+				"link": "Política de privacitat"
+			},
+			"law": {
+				"title": "8. Legislació aplicable",
+				"paragraphs": [
+					"Aquest avís legal es regeix per la legislació aplicable a Alemanya i per la normativa de la Unió Europea que sigui pertinent.",
+					"Qualsevol controvèrsia relacionada amb l'aplicació es resoldrà davant dels òrgans jurisdiccionals competents d'acord amb les normes legals aplicables."
+				]
+			},
+			"contact": {
+				"title": "9. Contacte",
+				"paragraphs": [
+					"Per a qualsevol consulta relacionada amb aquest avís legal o amb el funcionament de l'aplicació, pots posar-te en contacte amb el titular a través de l'adreça de correu electrònic següent:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	},
+	"terms": {
+		"title": "Termes i condicions",
+		"subtitle": "Condicions que regulen l'accés i la utilització d'aquesta aplicació.",
+		"lastUpdated": "Última actualització: 22 de desembre de 2026",
+		"sections": {
+			"general": {
+				"title": "1. Informació general",
+				"paragraphs": [
+					"Aquests termes i condicions regulen l'accés i la utilització d'aquesta aplicació, destinada a facilitar l'organització i la participació en sortejos d'Amic Invisible.",
+					"L'aplicació està gestionada per una persona física establerta a Alemanya, les dades identificatives i de contacte de la qual figuren a l'Avís legal.",
+					"L'accés i la utilització de l'aplicació impliquen que l'usuari ha tingut l'oportunitat de consultar aquests termes i condicions i accepta utilitzar-la d'acord amb el que s'hi estableix."
+				]
+			},
+			"service": {
+				"title": "2. Descripció del servei",
+				"paragraphs": [
+					"L'aplicació permet organitzar i participar en sortejos d'Amic Invisible de manera senzilla.",
+					"La persona administradora pot crear un sorteig introduint els noms o sobrenoms dels participants. Un cop generat, el sistema assigna a cada participant una altra persona a qui haurà de fer un regal.",
+					"Cada participant pot consultar individualment la seva assignació introduint l'identificador que li hagi facilitat la persona organitzadora.",
+					"L'aplicació permet a la persona administradora consultar la llista de participants, els seus identificadors i si han consultat la seva assignació.",
+					"L'aplicació no organitza físicament les trobades, no gestiona la compra o el lliurament de regals i no intervé en les relacions entre els participants."
+				]
+			},
+			"eligibility": {
+				"title": "3. Usuaris i accés",
+				"paragraphs": [
+					"L'aplicació s'adreça al públic en general i no estableix una edat mínima específica per utilitzar-la.",
+					"Els menors hauran d'utilitzar el servei d'acord amb el seu grau de maduresa i sota l'orientació i supervisió dels seus pares, tutors o representants legals quan correspongui.",
+					"No cal crear un compte d'usuari ni proporcionar una contrasenya per consultar una assignació. L'accés a les funcions d'administració està restringit mitjançant credencials.",
+					"L'usuari es compromet a utilitzar l'aplicació de manera lícita, responsable i d'acord amb la seva finalitat."
+				]
+			},
+			"freeService": {
+				"title": "4. Gratuïtat del servei",
+				"paragraphs": [
+					"L'ús de l'aplicació és gratuït.",
+					"Actualment, l'aplicació no ofereix subscripcions de pagament, compres integrades ni serveis de pagament.",
+					"L'aplicació no mostra publicitat com a part del seu funcionament.",
+					"El titular no garanteix que aquestes condicions comercials es mantinguin inalterades en el futur. Qualsevol modificació rellevant serà comunicada i, quan correspongui, s'actualitzaran aquests termes."
+				]
+			},
+			"organizer": {
+				"title": "5. Responsabilitats de la persona organitzadora",
+				"paragraphs": [
+					"La persona que crea un sorteig actua com a organitzadora i és responsable de les dades que hi introdueix, inclosos els noms o sobrenoms dels participants.",
+					"La persona organitzadora ha de comprovar que les dades introduïdes són correctes abans de generar el sorteig.",
+					"La persona organitzadora és responsable de distribuir a cada participant el seu identificador corresponent i de fer-ho de manera segura i confidencial.",
+					"Els identificadors permeten consultar les assignacions individuals. Qualsevol persona que aconsegueixi l'identificador d'un altre participant podrà consultar l'assignació associada a aquest identificador.",
+					"Per aquest motiu, correspon a la persona organitzadora adoptar les precaucions necessàries per evitar que els identificadors es comparteixin amb persones no autoritzades.",
+					"El titular de l'aplicació no es responsabilitza dels errors derivats de dades incorrectes introduïdes per la persona organitzadora ni de la divulgació o distribució inadequada dels identificadors per part seva."
+				]
+			},
+			"participants": {
+				"title": "6. Responsabilitats dels participants",
+				"paragraphs": [
+					"Cada participant ha d'utilitzar exclusivament l'identificador que li hagi facilitat la persona organitzadora.",
+					"Els participants han de mantenir la confidencialitat dels seus identificadors i evitar compartir-los amb altres persones.",
+					"Els participants no han d'intentar accedir a funcions d'administració, obtenir identificadors de tercers mitjançant procediments no autoritzats ni alterar el funcionament de l'aplicació.",
+					"Es prohibeix utilitzar l'aplicació amb finalitats diferents de la consulta de l'assignació o per dur a terme activitats il·lícites."
+				]
+			},
+			"draws": {
+				"title": "7. Generació i eliminació de sortejos",
+				"paragraphs": [
+					"Un cop generat un sorteig, les assignacions resultants no es poden modificar individualment des de l'aplicació.",
+					"Si cal corregir un sorteig, la persona administradora podrà eliminar-lo completament i, si ho considera oportú, crear-ne un de nou.",
+					"L'eliminació d'un sorteig implica la supressió de les dades associades a la base de dades operativa de l'aplicació, d'acord amb el funcionament tècnic del servei.",
+					"L'eliminació no implica necessàriament la desaparició immediata de qualsevol còpia de seguretat o registre tècnic que pugui existir temporalment per motius de seguretat, manteniment o recuperació del servei.",
+					"El titular no garanteix la conservació dels sortejos ni dels seus resultats durant un període determinat. Un cop eliminat un sorteig, les seves assignacions poden deixar d'estar disponibles de manera permanent."
+				]
+			},
+			"availability": {
+				"title": "8. Disponibilitat, manteniment i modificacions",
+				"paragraphs": [
+					"El titular procura mantenir l'aplicació disponible i operativa, però no garanteix un funcionament ininterromput, permanent o lliure d'errors.",
+					"L'aplicació depèn de serveis d'infraestructura i allotjament de tercers, de manera que la seva disponibilitat també es pot veure afectada per circumstàncies alienes al control del titular.",
+					"El titular es reserva el dret de dur a terme tasques de manteniment, actualitzacions, modificacions tècniques o interrupcions temporals quan sigui necessari.",
+					"El titular podrà modificar, suspendre o tancar l'aplicació, totalment o parcialment, en qualsevol moment, per motius tècnics, econòmics, de seguretat o per decisió pròpia.",
+					"El titular procurarà informar de les interrupcions o els canvis rellevants quan les circumstàncies ho permetin, sense que això constitueixi una obligació de mantenir el servei disponible de manera indefinida."
+				]
+			},
+			"prohibited": {
+				"title": "9. Usos prohibits",
+				"paragraphs": [
+					"Es prohibeix utilitzar l'aplicació amb qualsevol finalitat il·lícita o contrària a aquests termes i condicions.",
+					"No està permès intentar accedir sense autorització a les funcions d'administració o a la informació d'altres participants.",
+					"No està permès manipular, alterar, interferir o comprometre el funcionament, la seguretat o la disponibilitat de l'aplicació.",
+					"Tampoc està permès utilitzar l'aplicació per introduir dades de tercers sense una base legítima per fer-ho o d'una manera que vulneri els seus drets."
+				]
+			},
+			"liability": {
+				"title": "10. Responsabilitat",
+				"paragraphs": [
+					"El titular fa esforços raonables perquè l'aplicació funcioni correctament, però no garanteix que les assignacions, les dades introduïdes pels organitzadors o la disponibilitat del servei estiguin lliures d'errors.",
+					"El titular no serà responsable dels problemes derivats de dades incorrectes introduïdes per la persona organitzadora, de la distribució inadequada dels identificadors o de l'ús no autoritzat d'identificadors per part de tercers.",
+					"El titular tampoc serà responsable dels acords, conflictes, regals, despeses o qualsevol altra relació que pugui sorgir entre els participants d'un sorteig.",
+					"Res del que s'estableix en aquests termes exclou o limita la responsabilitat del titular quan aquesta exclusió o limitació no estigui permesa per la legislació aplicable, inclosos els supòsits de dol, negligència greu o danys personals quan correspongui."
+				]
+			},
+			"privacy": {
+				"title": "11. Protecció de dades",
+				"paragraphs": [
+					"L'ús de l'aplicació pot implicar el tractament de dades personals, inclosos els noms o sobrenoms dels participants, els identificadors i les dades relatives a la consulta de les assignacions.",
+					"El tractament d'aquestes dades es regeix per la Política de privacitat, on es proporciona informació detallada sobre les finalitats, les bases jurídiques, els terminis de conservació, els proveïdors i els drets de les persones afectades.",
+					"L'usuari pot consultar aquesta informació a la Política de privacitat."
+				],
+				"link": "Consultar la Política de privacitat"
+			},
+			"changes": {
+				"title": "12. Modificacions dels termes",
+				"paragraphs": [
+					"El titular podrà actualitzar aquests termes i condicions quan sigui necessari, per exemple, a causa de canvis tècnics, funcionals o legals.",
+					"La versió vigent estarà disponible en aquesta mateixa pàgina i n'indicarà la data de l'última actualització.",
+					"Quan els canvis siguin rellevants, el titular procurarà informar-ne mitjançant un avís visible a l'aplicació."
+				]
+			},
+			"law": {
+				"title": "13. Legislació aplicable",
+				"paragraphs": [
+					"Aquests termes i condicions s'interpretaran d'acord amb la legislació alemanya i la normativa de la Unió Europea que sigui aplicable.",
+					"Les controvèrsies que puguin sorgir es resoldran davant dels òrgans jurisdiccionals competents d'acord amb les normes legals aplicables.",
+					"Res del que es disposa en aquests termes limita els drets que corresponen als usuaris en virtut de les normes imperatives de protecció dels consumidors o de qualsevol altra disposició legal aplicable."
+				]
+			},
+			"contact": {
+				"title": "14. Contacte",
+				"paragraphs": [
+					"Per a qualsevol consulta relacionada amb aquests termes i condicions o amb l'ús de l'aplicació, pots posar-te en contacte amb el titular:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	}
+}

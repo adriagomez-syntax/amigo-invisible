@@ -1,0 +1,393 @@
+{
+	"app": {
+		"name": "Amigo Invisible",
+		"slogan": "Organiza tu amigo invisible"
+	},
+	"header": {
+		"changeLanguage": "Cambiar idioma",
+		"changeTheme": "Cambiar tema"
+	},
+	"footer": {
+		"copyright": "© {{ year }} Adraios. Todos los derechos reservados.",
+		"legal": "Aviso legal",
+		"terms": "Términos y condiciones",
+		"privacy": "Política de privacidad"
+	},
+	"main": {
+		"title": "El secreto está a punto de revelarse",
+		"description": "Esta Navidad, alguien especial espera tu regalo.",
+		"formTitle": "¿Quién te ha tocado?",
+		"formDescription": "Introduce tu identificador para descubrir tu amigo invisible.",
+		"participantIdLabel": "ID del participante",
+		"participantIdPlaceholder": "Introduce tu ID...",
+		"submit": "Descubrir mi amigo invisible",
+		"privacyNote": "Tu asignación es completamente privada.",
+		"adminPrompt": "¿Organizas el amigo invisible?",
+		"adminLink": "Acceder al panel de administración",
+		"termsNotice": "Al utilizar esta aplicación, confirmas que has podido consultar nuestros <1>Términos y condiciones</1> y nuestra <2>Política de privacidad</2>."
+	},
+	"assignment": {
+		"loadingTitle": "Preparando tu sorpresa",
+		"successTitle": "¡Ya tenemos tu regalo!",
+		"loadingDescription": "Estamos descubriendo quién será la persona afortunada...",
+		"revealDescription": "Esta Navidad tienes una misión especial:",
+		"yourPerson": "Tu amigo invisible es...",
+		"secretNote": "¡Recuerda mantenerlo en secreto hasta Navidad!",
+		"close": "Volver",
+		"closeLabel": "Cerrar"
+		},
+	"common": {
+		"backToHome": "Volver al inicio"
+	},
+	"legalNotice": {
+		"title": "Aviso legal",
+		"subtitle": "Información sobre el titular y las condiciones generales de uso de esta aplicación.",
+		"lastUpdated": "Última actualización: 22 de diciembre de 2026",
+		"sections": {
+			"provider": {
+				"title": "1. Información del titular",
+				"intro": "En cumplimiento de las obligaciones de información aplicables a los servicios digitales en Alemania, se facilitan los siguientes datos de identificación del titular de esta aplicación:",
+				"nameLabel": "Titular:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Dirección postal:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt",
+				"emailLabel": "Correo electrónico:",
+				"email": "arakardian@hotmail.com",
+				"phoneLabel": "Teléfono:",
+				"phone": "+34 722 860 333",
+				"countryLabel": "País de establecimiento:",
+				"country": "Alemania"
+			},
+			"purpose": {
+				"title": "2. Objeto de la aplicación",
+				"paragraphs": [
+					"Esta aplicación tiene como finalidad facilitar la organización y participación en sorteos de Amigo Invisible.",
+					"La persona administradora puede crear sorteos e introducir los nombres o motes de las personas participantes. Una vez generado el sorteo, cada participante puede consultar de forma individual la persona que le ha sido asignada mediante el identificador correspondiente.",
+					"La aplicación también permite a la persona administradora consultar la lista de participantes, sus identificadores y si han accedido a consultar su asignación."
+				]
+			},
+			"access": {
+				"title": "3. Acceso y condiciones de uso",
+				"paragraphs": [
+					"El acceso a la aplicación es público y gratuito. No obstante, las funciones de administración y creación de sorteos están protegidas mediante credenciales de acceso.",
+					"En el momento de publicación de este aviso, las credenciales de administración están bajo el control exclusivo del titular de la aplicación.",
+					"Las personas participantes deberán utilizar únicamente el identificador que les haya sido facilitado para consultar su asignación. Cada usuario se compromete a utilizar la aplicación de forma lícita, responsable y conforme a su finalidad.",
+					"Queda prohibido utilizar la aplicación para introducir contenidos ilícitos, acceder sin autorización a funciones restringidas, alterar sorteos o interferir en el funcionamiento del servicio."
+				]
+			},
+			"responsibility": {
+				"title": "4. Responsabilidad y disponibilidad del servicio",
+				"paragraphs": [
+					"El titular procurará mantener la aplicación disponible y funcionando correctamente, pero no garantiza que el servicio esté disponible de forma ininterrumpida o libre de errores.",
+					"El titular podrá realizar tareas de mantenimiento, actualizaciones, modificaciones o interrupciones temporales cuando resulte necesario por motivos técnicos, de seguridad o de funcionamiento.",
+					"El titular no será responsable de los daños derivados de un uso indebido de la aplicación por parte de los usuarios, sin perjuicio de las responsabilidades que no puedan excluirse conforme a la legislación aplicable.",
+					"La información y las asignaciones mostradas por la aplicación dependen de los datos introducidos al crear cada sorteo. El titular no garantiza que los nombres, motes o demás datos introducidos por la persona administradora sean correctos."
+				]
+			},
+			"intellectualProperty": {
+				"title": "5. Propiedad intelectual",
+				"paragraphs": [
+					"Salvo que se indique lo contrario, el diseño, la estructura, el código, los elementos gráficos, los textos y los demás contenidos propios de la aplicación están protegidos por la normativa aplicable en materia de propiedad intelectual e industrial.",
+					"No está permitida la reproducción, distribución, modificación o explotación de dichos elementos sin la autorización previa de su titular, salvo en los casos permitidos legalmente."
+				]
+			},
+			"thirdParties": {
+				"title": "6. Servicios de terceros",
+				"paragraphs": [
+					"La aplicación utiliza servicios de infraestructura y alojamiento proporcionados por Amazon Web Services (AWS) para su publicación y funcionamiento.",
+					"La infraestructura de AWS utilizada por la aplicación está configurada en la región eu-north-1 (Europe - Stockholm).",
+					"Los servicios de terceros se rigen también por sus propias condiciones y políticas. El titular no controla los servicios externos ni puede garantizar su disponibilidad permanente."
+				]
+			},
+			"privacy": {
+				"title": "7. Protección de datos personales",
+				"paragraphs": [
+					"El uso de la aplicación puede implicar el tratamiento de datos personales, como identificadores de participantes y nombres o motes introducidos para organizar los sorteos.",
+					"La información detallada sobre los datos tratados, las finalidades, la base jurídica, los plazos de conservación, los destinatarios y los derechos de las personas usuarias se encuentra en la Política de privacidad.",
+					"Puedes consultar la información sobre el tratamiento de datos en nuestra Política de privacidad."
+				],
+				"link": "Política de privacidad"
+			},
+			"law": {
+				"title": "8. Legislación aplicable",
+				"paragraphs": [
+					"Este aviso legal se rige por la legislación aplicable en Alemania y por la normativa de la Unión Europea que resulte pertinente.",
+					"Cualquier controversia relacionada con la aplicación se resolverá ante los órganos jurisdiccionales competentes conforme a las normas legales aplicables."
+				]
+			},
+			"contact": {
+				"title": "9. Contacto",
+				"paragraphs": [
+					"Para cualquier consulta relacionada con este aviso legal o con el funcionamiento de la aplicación, puedes ponerte en contacto con el titular a través de la siguiente dirección de correo electrónico:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+		},
+	"terms": {
+		"title": "Términos y condiciones",
+		"subtitle": "Condiciones que regulan el acceso y la utilización de esta aplicación.",
+		"lastUpdated": "Última actualización: 22 de diciembre de 2026",
+		"sections": {
+			"general": {
+				"title": "1. Información general",
+				"paragraphs": [
+					"Estos términos y condiciones regulan el acceso y la utilización de esta aplicación, destinada a facilitar la organización y participación en sorteos de Amigo Invisible.",
+					"La aplicación es gestionada por una persona física establecida en Alemania, cuyos datos de identificación y contacto figuran en el Aviso legal.",
+					"El acceso y la utilización de la aplicación implican que el usuario ha tenido la oportunidad de consultar estos términos y condiciones y acepta utilizarlos de conformidad con lo aquí establecido."
+				]
+			},
+			"service": {
+				"title": "2. Descripción del servicio",
+				"paragraphs": [
+					"La aplicación permite organizar y participar en sorteos de Amigo Invisible de forma sencilla.",
+					"La persona administradora puede crear un sorteo introduciendo los nombres o motes de los participantes. Una vez generado, el sistema asigna a cada participante otra persona a quien deberá realizar un regalo.",
+					"Cada participante puede consultar individualmente su asignación introduciendo el identificador que le haya facilitado la persona organizadora.",
+					"La aplicación permite al administrador consultar la lista de participantes, sus identificadores y si han consultado su asignación.",
+					"La aplicación no organiza físicamente los encuentros, no gestiona la compra o entrega de regalos y no interviene en las relaciones entre los participantes."
+				]
+			},
+			"eligibility": {
+				"title": "3. Usuarios y acceso",
+				"paragraphs": [
+					"La aplicación está dirigida al público en general y no establece una edad mínima específica para su utilización.",
+					"Los menores deberán utilizar el servicio de acuerdo con su grado de madurez y bajo la orientación y supervisión de sus padres, tutores o representantes legales cuando corresponda.",
+					"No es necesario crear una cuenta de usuario ni proporcionar una contraseña para consultar una asignación. El acceso a las funciones de administración está restringido mediante credenciales.",
+					"El usuario se compromete a utilizar la aplicación de forma lícita, responsable y de acuerdo con su finalidad."
+				]
+			},
+			"freeService": {
+				"title": "4. Gratuidad del servicio",
+				"paragraphs": [
+					"La utilización de la aplicación es gratuita.",
+					"Actualmente, la aplicación no ofrece suscripciones de pago, compras integradas ni servicios de pago.",
+					"La aplicación no muestra publicidad como parte de su funcionamiento.",
+					"El titular no garantiza que estas condiciones comerciales permanezcan inalteradas en el futuro. Cualquier modificación relevante será comunicada y, cuando corresponda, se actualizarán estos términos."
+				]
+			},
+			"organizer": {
+				"title": "5. Responsabilidades de la persona organizadora",
+				"paragraphs": [
+					"La persona que crea un sorteo actúa como organizadora y es responsable de los datos que introduce, incluidos los nombres o motes de los participantes.",
+					"La persona organizadora debe comprobar que los datos introducidos son correctos antes de generar el sorteo.",
+					"La persona organizadora es responsable de distribuir a cada participante su identificador correspondiente y de hacerlo de forma segura y confidencial.",
+					"Los identificadores permiten consultar las asignaciones individuales. Cualquier persona que consiga el identificador de otro participante podrá consultar la asignación asociada a dicho identificador.",
+					"Por este motivo, corresponde a la persona organizadora adoptar las precauciones necesarias para evitar que los identificadores se compartan con personas no autorizadas.",
+					"El titular de la aplicación no se responsabiliza de los errores derivados de datos incorrectos introducidos por la persona organizadora ni de la divulgación o distribución inadecuada de los identificadores por parte de esta."
+				]
+			},
+			"participants": {
+				"title": "6. Responsabilidades de los participantes",
+				"paragraphs": [
+					"Cada participante debe utilizar exclusivamente el identificador que le haya facilitado la persona organizadora.",
+					"Los participantes deben mantener la confidencialidad de sus identificadores y evitar compartirlos con otras personas.",
+					"Los participantes no deben intentar acceder a funciones de administración, obtener identificadores de terceros mediante procedimientos no autorizados ni alterar el funcionamiento de la aplicación.",
+					"El uso de la aplicación para fines distintos de la consulta de la asignación o para actividades ilícitas está prohibido."
+				]
+			},
+			"draws": {
+				"title": "7. Generación y eliminación de sorteos",
+				"paragraphs": [
+					"Una vez generado un sorteo, las asignaciones resultantes no pueden modificarse individualmente desde la aplicación.",
+					"Si es necesario corregir un sorteo, la persona administradora podrá eliminarlo por completo y, si lo considera oportuno, crear uno nuevo.",
+					"La eliminación de un sorteo implica la supresión de los datos asociados en la base de datos operativa de la aplicación, de acuerdo con el funcionamiento técnico del servicio.",
+					"La eliminación no implica necesariamente la desaparición inmediata de cualquier copia de seguridad o registro técnico que pueda existir temporalmente por motivos de seguridad, mantenimiento o recuperación del servicio.",
+					"El titular no garantiza la conservación de los sorteos ni de sus resultados durante un periodo determinado. Una vez eliminado un sorteo, sus asignaciones pueden dejar de estar disponibles de forma permanente."
+				]
+			},
+			"availability": {
+				"title": "8. Disponibilidad, mantenimiento y modificaciones",
+				"paragraphs": [
+					"El titular procura mantener la aplicación disponible y operativa, pero no garantiza un funcionamiento ininterrumpido, permanente o libre de errores.",
+					"La aplicación depende de servicios de infraestructura y alojamiento de terceros, por lo que su disponibilidad también puede verse afectada por circunstancias ajenas al control del titular.",
+					"El titular se reserva el derecho de realizar tareas de mantenimiento, actualizaciones, modificaciones técnicas o interrupciones temporales cuando resulte necesario.",
+					"El titular podrá modificar, suspender o cerrar la aplicación, total o parcialmente, en cualquier momento, por motivos técnicos, económicos, de seguridad o por decisión propia.",
+					"El titular procurará informar de las interrupciones o cambios relevantes cuando las circunstancias lo permitan, sin que ello constituya una obligación de mantener el servicio disponible de forma indefinida."
+				]
+			},
+			"prohibited": {
+				"title": "9. Usos prohibidos",
+				"paragraphs": [
+					"Queda prohibido utilizar la aplicación para cualquier finalidad ilícita o contraria a estos términos y condiciones.",
+					"No está permitido intentar acceder sin autorización a las funciones de administración o a información de otros participantes.",
+					"No está permitido manipular, alterar, interferir o comprometer el funcionamiento, la seguridad o la disponibilidad de la aplicación.",
+					"Tampoco está permitido utilizar la aplicación para introducir datos de terceros sin una base legítima para ello o de una forma que vulnere sus derechos."
+				]
+			},
+			"liability": {
+				"title": "10. Responsabilidad",
+				"paragraphs": [
+					"El titular realiza esfuerzos razonables para que la aplicación funcione correctamente, pero no garantiza que las asignaciones, los datos introducidos por los organizadores o la disponibilidad del servicio estén libres de errores.",
+					"El titular no será responsable de los problemas derivados de datos incorrectos introducidos por la persona organizadora, de la distribución inadecuada de identificadores o del uso no autorizado de identificadores por terceros.",
+					"El titular tampoco será responsable de los acuerdos, conflictos, regalos, gastos o cualquier otra relación que pueda surgir entre los participantes de un sorteo.",
+					"Nada de lo establecido en estos términos excluye o limita la responsabilidad del titular cuando dicha exclusión o limitación no esté permitida por la legislación aplicable, incluyendo los supuestos de dolo, negligencia grave o daños personales cuando corresponda."
+				]
+			},
+			"privacy": {
+				"title": "11. Protección de datos",
+				"paragraphs": [
+					"El uso de la aplicación puede implicar el tratamiento de datos personales, incluidos nombres o motes de participantes, identificadores y datos relativos a la consulta de las asignaciones.",
+					"El tratamiento de estos datos se rige por la Política de privacidad, donde se proporciona información detallada sobre las finalidades, las bases jurídicas, los plazos de conservación, los proveedores y los derechos de las personas afectadas.",
+					"El usuario puede consultar dicha información en la Política de privacidad."
+				],
+				"link": "Consultar la Política de privacidad"
+			},
+			"changes": {
+				"title": "12. Modificaciones de los términos",
+				"paragraphs": [
+					"El titular podrá actualizar estos términos y condiciones cuando resulte necesario, por ejemplo, debido a cambios técnicos, funcionales o legales.",
+					"La versión vigente estará disponible en esta misma página e indicará su fecha de última actualización.",
+					"Cuando los cambios sean relevantes, el titular procurará informar de ellos mediante un aviso visible en la aplicación."
+				]
+			},
+			"law": {
+				"title": "13. Legislación aplicable",
+				"paragraphs": [
+					"Estos términos y condiciones se interpretarán conforme a la legislación alemana y a la normativa de la Unión Europea que resulte aplicable.",
+					"Las controversias que puedan surgir se resolverán ante los órganos jurisdiccionales competentes conforme a las normas legales aplicables.",
+					"Nada de lo dispuesto en estos términos limita los derechos que correspondan a los usuarios en virtud de las normas imperativas de protección de consumidores o de cualquier otra disposición legal aplicable."
+				]
+			},
+			"contact": {
+				"title": "14. Contacto",
+				"paragraphs": [
+					"Para cualquier consulta relacionada con estos términos y condiciones o con el uso de la aplicación, puedes ponerte en contacto con el titular:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	},
+	"terms": {
+		"title": "Allgemeine Geschäftsbedingungen",
+		"subtitle": "Bedingungen für den Zugang zu und die Nutzung dieser Anwendung.",
+		"lastUpdated": "Letzte Aktualisierung: 22. Dezember 2026",
+		"sections": {
+			"general": {
+				"title": "1. Allgemeine Informationen",
+				"paragraphs": [
+					"Diese Allgemeinen Geschäftsbedingungen regeln den Zugang zu und die Nutzung dieser Anwendung, die dazu dient, die Organisation und Teilnahme an Wichtelaktionen zu erleichtern.",
+					"Die Anwendung wird von einer in Deutschland ansässigen natürlichen Person betrieben, deren Identifikations- und Kontaktdaten im Impressum angegeben sind.",
+					"Mit dem Zugriff auf und der Nutzung der Anwendung bestätigt der Nutzer, dass er die Möglichkeit hatte, diese Allgemeinen Geschäftsbedingungen einzusehen, und verpflichtet sich, die Anwendung gemäß den hierin festgelegten Bestimmungen zu nutzen."
+				]
+			},
+			"service": {
+				"title": "2. Beschreibung des Dienstes",
+				"paragraphs": [
+					"Die Anwendung ermöglicht es, Wichtelaktionen auf einfache Weise zu organisieren und daran teilzunehmen.",
+					"Die Administratorin oder der Administrator kann eine Wichtelaktion erstellen, indem die Namen oder Spitznamen der Teilnehmenden eingegeben werden. Nach der Erstellung der Auslosung weist das System jeder teilnehmenden Person eine andere Person zu, die sie beschenken soll.",
+					"Jede teilnehmende Person kann ihre Zuteilung individuell einsehen, indem sie die von der organisierenden Person mitgeteilte Kennung eingibt.",
+					"Die Anwendung ermöglicht es der Administratorin oder dem Administrator, die Teilnehmerliste, die jeweiligen Kennungen und den Status der Einsichtnahme in die Zuteilungen einzusehen.",
+					"Die Anwendung organisiert keine persönlichen Treffen, übernimmt weder den Kauf noch die Lieferung von Geschenken und greift nicht in die Beziehungen zwischen den Teilnehmenden ein."
+				]
+			},
+			"eligibility": {
+				"title": "3. Nutzer und Zugang",
+				"paragraphs": [
+					"Die Anwendung richtet sich an die Allgemeinheit und legt kein bestimmtes Mindestalter für ihre Nutzung fest.",
+					"Minderjährige müssen den Dienst entsprechend ihrem Reifegrad und gegebenenfalls unter Anleitung und Aufsicht ihrer Eltern, Erziehungsberechtigten oder gesetzlichen Vertreter nutzen.",
+					"Um eine Zuteilung einzusehen, ist weder die Erstellung eines Benutzerkontos noch die Angabe eines Passworts erforderlich. Der Zugang zu den Verwaltungsfunktionen ist durch Zugangsdaten beschränkt.",
+					"Der Nutzer verpflichtet sich, die Anwendung rechtmäßig, verantwortungsbewusst und entsprechend ihrem vorgesehenen Zweck zu nutzen."
+				]
+			},
+			"freeService": {
+				"title": "4. Kostenlose Nutzung des Dienstes",
+				"paragraphs": [
+					"Die Nutzung der Anwendung ist kostenlos.",
+					"Derzeit bietet die Anwendung weder kostenpflichtige Abonnements noch In-App-Käufe oder kostenpflichtige Dienste an.",
+					"Die Anwendung zeigt im Rahmen ihres Betriebs keine Werbung an.",
+					"Der Betreiber übernimmt keine Gewähr dafür, dass diese kommerziellen Bedingungen auch in Zukunft unverändert bleiben. Wesentliche Änderungen werden mitgeteilt und diese Allgemeinen Geschäftsbedingungen gegebenenfalls entsprechend aktualisiert."
+				]
+			},
+			"organizer": {
+				"title": "5. Verantwortlichkeiten der organisierenden Person",
+				"paragraphs": [
+					"Die Person, die eine Wichtelaktion erstellt, handelt als organisierende Person und ist für die von ihr eingegebenen Daten verantwortlich, einschließlich der Namen oder Spitznamen der Teilnehmenden.",
+					"Die organisierende Person muss vor der Erstellung der Auslosung überprüfen, ob die eingegebenen Daten korrekt sind.",
+					"Die organisierende Person ist dafür verantwortlich, jeder teilnehmenden Person die entsprechende Kennung mitzuteilen und dabei sicherzustellen, dass dies auf sichere und vertrauliche Weise geschieht.",
+					"Mithilfe der Kennungen können die individuellen Zuteilungen eingesehen werden. Jede Person, die die Kennung einer anderen teilnehmenden Person erhält, kann die mit dieser Kennung verbundene Zuteilung einsehen.",
+					"Aus diesem Grund muss die organisierende Person die erforderlichen Vorsichtsmaßnahmen treffen, um zu verhindern, dass Kennungen an unbefugte Personen weitergegeben werden.",
+					"Der Betreiber der Anwendung übernimmt keine Verantwortung für Fehler aufgrund falscher Angaben der organisierenden Person oder für die unsachgemäße Offenlegung oder Weitergabe von Kennungen durch diese Person."
+				]
+			},
+			"participants": {
+				"title": "6. Verantwortlichkeiten der Teilnehmenden",
+				"paragraphs": [
+					"Jede teilnehmende Person darf ausschließlich die von der organisierenden Person mitgeteilte Kennung verwenden.",
+					"Die Teilnehmenden müssen ihre Kennungen vertraulich behandeln und dürfen diese nicht an andere Personen weitergeben.",
+					"Die Teilnehmenden dürfen weder versuchen, auf Verwaltungsfunktionen zuzugreifen, noch sich durch unbefugte Verfahren Kennungen anderer Personen zu beschaffen oder den Betrieb der Anwendung zu beeinträchtigen.",
+					"Die Nutzung der Anwendung zu anderen Zwecken als der Einsichtnahme in die eigene Zuteilung oder für rechtswidrige Aktivitäten ist untersagt."
+				]
+			},
+			"draws": {
+				"title": "7. Erstellung und Löschung von Wichtelaktionen",
+				"paragraphs": [
+					"Nach der Erstellung einer Wichtelaktion können die daraus resultierenden Zuteilungen innerhalb der Anwendung nicht einzeln geändert werden.",
+					"Falls eine Wichtelaktion korrigiert werden muss, kann die Administratorin oder der Administrator sie vollständig löschen und gegebenenfalls eine neue erstellen.",
+					"Die Löschung einer Wichtelaktion umfasst die Entfernung der zugehörigen Daten aus der operativen Datenbank der Anwendung gemäß der technischen Funktionsweise des Dienstes.",
+					"Die Löschung bedeutet nicht zwangsläufig, dass vorhandene Sicherungskopien oder technische Protokolle, die aus Sicherheits-, Wartungs- oder Wiederherstellungsgründen vorübergehend gespeichert sein können, sofort entfernt werden.",
+					"Der Betreiber garantiert nicht, dass Wichtelaktionen oder deren Ergebnisse für einen bestimmten Zeitraum gespeichert bleiben. Nach der Löschung einer Wichtelaktion können deren Zuteilungen dauerhaft nicht mehr verfügbar sein."
+				]
+			},
+			"availability": {
+				"title": "8. Verfügbarkeit, Wartung und Änderungen",
+				"paragraphs": [
+					"Der Betreiber bemüht sich, die Anwendung verfügbar und betriebsbereit zu halten, garantiert jedoch keinen unterbrechungsfreien, dauerhaften oder fehlerfreien Betrieb.",
+					"Die Anwendung ist von Infrastruktur- und Hostingdiensten Dritter abhängig. Ihre Verfügbarkeit kann daher auch durch Umstände beeinträchtigt werden, die außerhalb der Kontrolle des Betreibers liegen.",
+					"Der Betreiber behält sich das Recht vor, bei Bedarf Wartungsarbeiten, Aktualisierungen, technische Änderungen oder vorübergehende Unterbrechungen durchzuführen.",
+					"Der Betreiber kann die Anwendung jederzeit aus technischen, wirtschaftlichen oder sicherheitsrelevanten Gründen oder nach eigenem Ermessen ganz oder teilweise ändern, aussetzen oder einstellen.",
+					"Der Betreiber wird sich bemühen, über wesentliche Unterbrechungen oder Änderungen zu informieren, sofern die Umstände dies zulassen. Daraus ergibt sich jedoch keine Verpflichtung, den Dienst auf unbestimmte Zeit verfügbar zu halten."
+				]
+			},
+			"prohibited": {
+				"title": "9. Unzulässige Nutzungen",
+				"paragraphs": [
+					"Die Nutzung der Anwendung zu rechtswidrigen Zwecken oder entgegen diesen Allgemeinen Geschäftsbedingungen ist untersagt.",
+					"Es ist nicht gestattet, ohne Berechtigung auf Verwaltungsfunktionen oder Informationen anderer Teilnehmender zuzugreifen.",
+					"Es ist nicht gestattet, den Betrieb, die Sicherheit oder die Verfügbarkeit der Anwendung zu manipulieren, zu verändern, zu beeinträchtigen oder zu gefährden.",
+					"Ebenso ist es untersagt, Daten Dritter ohne eine rechtmäßige Grundlage oder in einer Weise einzugeben, die deren Rechte verletzt."
+				]
+			},
+			"liability": {
+				"title": "10. Haftung",
+				"paragraphs": [
+					"Der Betreiber unternimmt angemessene Anstrengungen, um den ordnungsgemäßen Betrieb der Anwendung sicherzustellen. Er garantiert jedoch nicht, dass die Zuteilungen, die von den organisierenden Personen eingegebenen Daten oder die Verfügbarkeit des Dienstes fehlerfrei sind.",
+					"Der Betreiber haftet nicht für Probleme, die durch falsche Angaben der organisierenden Person, die unsachgemäße Weitergabe von Kennungen oder die unbefugte Verwendung von Kennungen durch Dritte entstehen.",
+					"Der Betreiber haftet ebenfalls nicht für Vereinbarungen, Streitigkeiten, Geschenke, Kosten oder sonstige Beziehungen, die zwischen den Teilnehmenden einer Wichtelaktion entstehen können.",
+					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schließt die Haftung des Betreibers aus oder beschränkt sie, sofern ein solcher Ausschluss oder eine solche Beschränkung nach geltendem Recht unzulässig ist. Dies gilt insbesondere für Fälle von Vorsatz, grober Fahrlässigkeit oder Personenschäden, soweit zutreffend."
+				]
+			},
+			"privacy": {
+				"title": "11. Datenschutz",
+				"paragraphs": [
+					"Die Nutzung der Anwendung kann die Verarbeitung personenbezogener Daten umfassen, darunter die Namen oder Spitznamen der Teilnehmenden, Kennungen und Daten über die Einsichtnahme in die Zuteilungen.",
+					"Die Verarbeitung dieser Daten unterliegt der Datenschutzerklärung, die ausführliche Informationen über die Verarbeitungszwecke, Rechtsgrundlagen, Speicherfristen, Dienstleister und die Rechte der betroffenen Personen enthält.",
+					"Der Nutzer kann diese Informationen in der Datenschutzerklärung einsehen."
+				],
+				"link": "Datenschutzerklärung aufrufen"
+			},
+			"changes": {
+				"title": "12. Änderungen der Allgemeinen Geschäftsbedingungen",
+				"paragraphs": [
+					"Der Betreiber kann diese Allgemeinen Geschäftsbedingungen bei Bedarf aktualisieren, beispielsweise aufgrund technischer, funktionaler oder rechtlicher Änderungen.",
+					"Die jeweils gültige Fassung ist auf dieser Seite verfügbar und enthält das Datum der letzten Aktualisierung.",
+					"Bei wesentlichen Änderungen wird sich der Betreiber bemühen, die Nutzer durch einen gut sichtbaren Hinweis innerhalb der Anwendung darüber zu informieren."
+				]
+			},
+			"law": {
+				"title": "13. Anwendbares Recht",
+				"paragraphs": [
+					"Diese Allgemeinen Geschäftsbedingungen unterliegen dem deutschen Recht sowie den einschlägigen Rechtsvorschriften der Europäischen Union.",
+					"Alle daraus entstehenden Streitigkeiten werden vor den zuständigen Gerichten gemäß den geltenden gesetzlichen Bestimmungen geklärt.",
+					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schränkt die Rechte ein, die den Nutzern aufgrund zwingender Verbraucherschutzvorschriften oder anderer anwendbarer gesetzlicher Bestimmungen zustehen."
+				]
+			},
+			"contact": {
+				"title": "14. Kontakt",
+				"paragraphs": [
+					"Bei Fragen zu diesen Allgemeinen Geschäftsbedingungen oder zur Nutzung der Anwendung kannst du den Betreiber kontaktieren:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	}
+}

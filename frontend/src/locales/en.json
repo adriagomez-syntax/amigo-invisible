@@ -1,0 +1,261 @@
+
+{
+	"app": {
+		"name": "Secret Santa",
+		"slogan": "Organize your Secret Santa"
+	},
+	"header": {
+		"changeLanguage": "Change language",
+		"changeTheme": "Change theme"
+	},
+	"footer": {
+		"copyright": "© {{ year }} Adraios. All rights reserved.",
+		"legal": "Legal notice",
+		"terms": "Terms and conditions",
+		"privacy": "Privacy policy"
+	},
+	"main": {
+		"title": "The secret is about to be revealed",
+		"description": "This Christmas, someone special is waiting for your gift.",
+		"formTitle": "Who did you get?",
+		"formDescription": "Enter your ID to discover your Secret Santa recipient.",
+		"participantIdLabel": "Participant ID",
+		"participantIdPlaceholder": "Enter your ID...",
+		"submit": "Reveal my Secret Santa recipient",
+		"privacyNote": "Your assignment is completely private.",
+		"adminPrompt": "Are you organizing the Secret Santa?",
+		"adminLink": "Access the administration panel",
+		"termsNotice": "By using this application, you confirm that you have had the opportunity to review our <1>Terms and Conditions</1> and our <2>Privacy Policy</2>."
+	},
+	"assignment": {
+		"loadingTitle": "Preparing your surprise",
+		"successTitle": "Your gift recipient is ready!",
+		"loadingDescription": "We're finding out who the lucky person will be...",
+		"revealDescription": "This Christmas, you have a special mission:",
+		"yourPerson": "Your Secret Santa recipient is...",
+		"secretNote": "Remember to keep it a secret until Christmas!",
+		"close": "Back",
+		"closeLabel": "Close"
+	},
+	"common": {
+		"backToHome": "Back to home"
+	},
+	"legalNotice": {
+		"title": "Legal notice",
+		"subtitle": "Information about the service provider and the general terms of use of this application.",
+		"lastUpdated": "Last updated: December 22, 2026",
+		"sections": {
+			"provider": {
+				"title": "1. Service provider information",
+				"intro": "In compliance with the information requirements applicable to digital services in Germany, the following identification details of the service provider of this application are provided:",
+				"nameLabel": "Service provider:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Postal address:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt",
+				"emailLabel": "Email:",
+				"email": "arakardian@hotmail.com",
+				"phoneLabel": "Phone:",
+				"phone": "+34 722 860 333",
+				"countryLabel": "Country of establishment:",
+				"country": "Germany"
+			},
+			"purpose": {
+				"title": "2. Purpose of the application",
+				"paragraphs": [
+					"This application is designed to facilitate the organization and participation in Secret Santa gift exchanges.",
+					"The administrator can create gift exchanges and enter the names or nicknames of the participants. Once the draw has been generated, each participant can individually check the person they have been assigned using their corresponding ID.",
+					"The application also allows the administrator to view the list of participants, their IDs, and whether they have accessed their assignment."
+				]
+			},
+			"access": {
+				"title": "3. Access and terms of use",
+				"paragraphs": [
+					"Access to the application is public and free of charge. However, the administration and gift exchange creation features are protected by access credentials.",
+					"At the time this notice is published, the administration credentials are under the exclusive control of the application's service provider.",
+					"Participants must only use the ID provided to them to check their assignment. Each user agrees to use the application lawfully, responsibly, and in accordance with its intended purpose.",
+					"It is prohibited to use the application to upload unlawful content, access restricted features without authorization, tamper with gift exchanges, or interfere with the operation of the service."
+				]
+			},
+			"responsibility": {
+				"title": "4. Liability and service availability",
+				"paragraphs": [
+					"The service provider will endeavor to keep the application available and functioning correctly but does not guarantee that the service will be uninterrupted or error-free.",
+					"The service provider may carry out maintenance, updates, modifications, or temporary interruptions whenever necessary for technical, security, or operational reasons.",
+					"The service provider shall not be liable for any damage resulting from users' improper use of the application, without prejudice to any liabilities that cannot be excluded under applicable law.",
+					"The information and assignments displayed by the application depend on the data entered when each gift exchange is created. The service provider does not guarantee that the names, nicknames, or other information entered by the administrator are correct."
+				]
+			},
+			"intellectualProperty": {
+				"title": "5. Intellectual property",
+				"paragraphs": [
+					"Unless otherwise stated, the design, structure, code, graphic elements, texts, and other original content of the application are protected by applicable intellectual and industrial property laws.",
+					"The reproduction, distribution, modification, or exploitation of these elements without the prior authorization of their owner is prohibited, except where legally permitted."
+				]
+			},
+			"thirdParties": {
+				"title": "6. Third-party services",
+				"paragraphs": [
+					"The application uses infrastructure and hosting services provided by Amazon Web Services (AWS) for its publication and operation.",
+					"The AWS infrastructure used by the application is configured in the eu-north-1 region (Europe - Stockholm).",
+					"Third-party services are also governed by their own terms and policies. The service provider does not control external services and cannot guarantee their continuous availability."
+				]
+			},
+			"privacy": {
+				"title": "7. Personal data protection",
+				"paragraphs": [
+					"Use of the application may involve the processing of personal data, such as participant IDs and names or nicknames entered to organize gift exchanges.",
+					"Detailed information about the data processed, the purposes of processing, the legal basis, retention periods, recipients, and users' rights can be found in the Privacy Policy.",
+					"You can find information about data processing in our Privacy Policy."
+				],
+				"link": "Privacy Policy"
+			},
+			"law": {
+				"title": "8. Applicable law",
+				"paragraphs": [
+					"This legal notice is governed by the applicable laws of Germany and the relevant regulations of the European Union.",
+					"Any dispute relating to the application shall be resolved by the competent courts in accordance with the applicable legal provisions."
+				]
+			},
+			"contact": {
+				"title": "9. Contact",
+				"paragraphs": [
+					"For any questions regarding this legal notice or the operation of the application, you can contact the service provider at the following email address:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	},
+	"terms": {
+		"title": "Terms and Conditions",
+		"subtitle": "Conditions governing access to and use of this application.",
+		"lastUpdated": "Last updated: December 22, 2026",
+		"sections": {
+			"general": {
+				"title": "1. General information",
+				"paragraphs": [
+					"These Terms and Conditions govern access to and use of this application, which is designed to facilitate the organization and participation in Secret Santa gift exchanges.",
+					"The application is operated by an individual based in Germany, whose identification and contact details are provided in the Legal Notice.",
+					"Accessing and using the application means that the user has had the opportunity to review these Terms and Conditions and agrees to use the application in accordance with the provisions set out herein."
+				]
+			},
+			"service": {
+				"title": "2. Description of the service",
+				"paragraphs": [
+					"The application allows users to easily organize and participate in Secret Santa gift exchanges.",
+					"The administrator can create a gift exchange by entering the participants' names or nicknames. Once generated, the system assigns each participant another person whom they must give a gift to.",
+					"Each participant can individually check their assignment by entering the ID provided by the organizer.",
+					"The application allows the administrator to view the list of participants, their IDs, and whether they have checked their assignments.",
+					"The application does not physically organize gatherings, manage the purchase or delivery of gifts, or intervene in relationships between participants."
+				]
+			},
+			"eligibility": {
+				"title": "3. Users and access",
+				"paragraphs": [
+					"The application is intended for the general public and does not establish a specific minimum age for its use.",
+					"Minors must use the service in accordance with their level of maturity and, where appropriate, under the guidance and supervision of their parents, guardians, or legal representatives.",
+					"There is no need to create a user account or provide a password to check an assignment. Access to administrative features is restricted by access credentials.",
+					"Users agree to use the application lawfully, responsibly, and in accordance with its intended purpose."
+				]
+			},
+			"freeService": {
+				"title": "4. Free service",
+				"paragraphs": [
+					"Use of the application is free of charge.",
+					"The application currently does not offer paid subscriptions, in-app purchases, or paid services.",
+					"The application does not display advertisements as part of its operation.",
+					"The owner does not guarantee that these commercial conditions will remain unchanged in the future. Any significant changes will be communicated and, where appropriate, these Terms and Conditions will be updated."
+				]
+			},
+			"organizer": {
+				"title": "5. Responsibilities of the organizer",
+				"paragraphs": [
+					"The person who creates a gift exchange acts as the organizer and is responsible for the information they enter, including the participants' names or nicknames.",
+					"The organizer must check that the information entered is correct before generating the gift exchange.",
+					"The organizer is responsible for distributing each participant's corresponding ID and ensuring that this is done securely and confidentially.",
+					"IDs allow participants to view their individual assignments. Anyone who obtains another participant's ID will be able to view the assignment associated with that ID.",
+					"For this reason, the organizer must take the necessary precautions to prevent IDs from being shared with unauthorized individuals.",
+					"The application owner is not responsible for errors resulting from incorrect information entered by the organizer or for the inappropriate disclosure or distribution of IDs by the organizer."
+				]
+			},
+			"participants": {
+				"title": "6. Responsibilities of participants",
+				"paragraphs": [
+					"Each participant must use only the ID provided by the organizer.",
+					"Participants must keep their IDs confidential and avoid sharing them with other people.",
+					"Participants must not attempt to access administrative features, obtain third-party IDs through unauthorized methods, or interfere with the operation of the application.",
+					"Using the application for purposes other than checking an assignment or for unlawful activities is prohibited."
+				]
+			},
+			"draws": {
+				"title": "7. Creation and deletion of gift exchanges",
+				"paragraphs": [
+					"Once a gift exchange has been generated, the resulting assignments cannot be individually modified through the application.",
+					"If a gift exchange needs to be corrected, the administrator may delete it entirely and, if deemed appropriate, create a new one.",
+					"Deleting a gift exchange involves removing the associated data from the application's operational database, in accordance with the technical operation of the service.",
+					"Deletion does not necessarily mean the immediate removal of any backup copy or technical record that may temporarily exist for security, maintenance, or service recovery purposes.",
+					"The owner does not guarantee that gift exchanges or their results will be retained for any specific period. Once a gift exchange has been deleted, its assignments may become permanently unavailable."
+				]
+			},
+			"availability": {
+				"title": "8. Availability, maintenance, and modifications",
+				"paragraphs": [
+					"The owner endeavors to keep the application available and operational but does not guarantee uninterrupted, continuous, or error-free operation.",
+					"The application relies on third-party infrastructure and hosting services, so its availability may also be affected by circumstances beyond the owner's control.",
+					"The owner reserves the right to carry out maintenance, updates, technical modifications, or temporary interruptions whenever necessary.",
+					"The owner may modify, suspend, or shut down the application, in whole or in part, at any time for technical, financial, or security reasons, or at their own discretion.",
+					"The owner will endeavor to provide information about significant interruptions or changes whenever circumstances allow, without this constituting an obligation to keep the service available indefinitely."
+				]
+			},
+			"prohibited": {
+				"title": "9. Prohibited uses",
+				"paragraphs": [
+					"Using the application for any unlawful purpose or in a manner contrary to these Terms and Conditions is prohibited.",
+					"Attempting to access administrative features or other participants' information without authorization is not permitted.",
+					"Manipulating, altering, interfering with, or compromising the operation, security, or availability of the application is not permitted.",
+					"It is also prohibited to use the application to enter third-party data without a legitimate legal basis or in a way that infringes their rights."
+				]
+			},
+			"liability": {
+				"title": "10. Liability",
+				"paragraphs": [
+					"The owner makes reasonable efforts to ensure that the application functions correctly but does not guarantee that assignments, information entered by organizers, or service availability will be error-free.",
+					"The owner shall not be liable for problems arising from incorrect information entered by the organizer, improper distribution of IDs, or unauthorized use of IDs by third parties.",
+					"The owner shall also not be liable for any agreements, disputes, gifts, expenses, or other relationships that may arise between participants in a gift exchange.",
+					"Nothing in these Terms and Conditions excludes or limits the owner's liability where such exclusion or limitation is not permitted under applicable law, including cases involving intentional misconduct, gross negligence, or personal injury, where applicable."
+				]
+			},
+			"privacy": {
+				"title": "11. Data protection",
+				"paragraphs": [
+					"Use of the application may involve the processing of personal data, including participants' names or nicknames, IDs, and information relating to access to assignments.",
+					"The processing of this data is governed by the Privacy Policy, which provides detailed information about the purposes of processing, legal bases, retention periods, service providers, and the rights of affected individuals.",
+					"Users can consult this information in the Privacy Policy."
+				],
+				"link": "View the Privacy Policy"
+			},
+			"changes": {
+				"title": "12. Changes to these Terms",
+				"paragraphs": [
+					"The owner may update these Terms and Conditions whenever necessary, for example, due to technical, functional, or legal changes.",
+					"The current version will be available on this same page and will indicate the date of its last update.",
+					"Where changes are significant, the owner will endeavor to notify users through a visible notice within the application."
+				]
+			},
+			"law": {
+				"title": "13. Applicable law",
+				"paragraphs": [
+					"These Terms and Conditions shall be interpreted in accordance with German law and the applicable regulations of the European Union.",
+					"Any disputes that may arise shall be resolved by the competent courts in accordance with the applicable legal provisions.",
+					"Nothing in these Terms and Conditions limits the rights granted to users under mandatory consumer protection laws or any other applicable legal provisions."
+				]
+			},
+			"contact": {
+				"title": "14. Contact",
+				"paragraphs": [
+					"For any questions regarding these Terms and Conditions or the use of the application, you can contact the owner:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	}
+}

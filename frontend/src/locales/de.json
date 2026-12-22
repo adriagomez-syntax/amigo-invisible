@@ -1,0 +1,128 @@
+
+{
+	"app": {
+		"name": "Wichteln",
+		"slogan": "Organisiere dein Wichteln"
+	},
+	"header": {
+		"changeLanguage": "Sprache ändern",
+		"changeTheme": "Design ändern"
+	},
+	"footer": {
+		"copyright": "© {{ year }} Adraios. Alle Rechte vorbehalten.",
+		"legal": "Impressum",
+		"terms": "AGB",
+		"privacy": "Datenschutz"
+	},
+	"main": {
+		"title": "Das Geheimnis wird bald gelüftet",
+		"description": "Dieses Weihnachten wartet jemand Besonderes auf dein Geschenk.",
+		"formTitle": "Wen hast du gezogen?",
+		"formDescription": "Gib deine Kennung ein, um herauszufinden, wen du beim Wichteln beschenken darfst.",
+		"participantIdLabel": "Teilnehmer-ID",
+		"participantIdPlaceholder": "Gib deine ID ein...",
+		"submit": "Mein Wichtelgeschenk entdecken",
+		"privacyNote": "Deine Zuteilung bleibt vollkommen privat.",
+		"adminPrompt": "Organisierst du das Wichteln?",
+		"adminLink": "Zum Administrationsbereich",
+		"termsNotice": "Mit der Nutzung dieser Anwendung bestätigst du, dass du unsere <1>AGB</1> und unsere <2>Datenschutz</2> einsehen konntest."
+	},
+	"assignment": {
+		"loadingTitle": "Deine Überraschung wird vorbereitet",
+		"successTitle": "Dein Wichtelgeschenk steht fest!",
+		"loadingDescription": "Wir finden gerade heraus, wer die glückliche Person sein wird...",
+		"revealDescription": "Dieses Weihnachten hast du eine besondere Mission:",
+		"yourPerson": "Du beschenkst...",
+		"secretNote": "Denk daran, das Geheimnis bis Weihnachten für dich zu behalten!",
+		"close": "Zurück",
+		"closeLabel": "Schließen"
+	},
+	"common": {
+		"backToHome": "Zurück zur Startseite"
+	},
+	"legalNotice": {
+		"title": "Impressum",
+		"subtitle": "Informationen zum Betreiber und zu den allgemeinen Nutzungsbedingungen dieser Anwendung.",
+		"lastUpdated": "Letzte Aktualisierung: 22. Dezember 2026",
+		"sections": {
+			"provider": {
+				"title": "1. Angaben zum Betreiber",
+				"intro": "In Erfüllung der für digitale Dienste in Deutschland geltenden Informationspflichten werden nachfolgend die Identifikationsdaten des Betreibers dieser Anwendung angegeben:",
+				"nameLabel": "Betreiber:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Postanschrift:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt",
+				"emailLabel": "E-Mail:",
+				"email": "arakardian@hotmail.com",
+				"phoneLabel": "Telefon:",
+				"phone": "+34 722 860 333",
+				"countryLabel": "Niederlassungsland:",
+				"country": "Deutschland"
+			},
+			"purpose": {
+				"title": "2. Zweck der Anwendung",
+				"paragraphs": [
+					"Diese Anwendung dient dazu, die Organisation und Teilnahme an Wichtelaktionen zu erleichtern.",
+					"Die Administratorin oder der Administrator kann Wichtelaktionen erstellen und die Namen oder Spitznamen der teilnehmenden Personen eingeben. Sobald die Auslosung erstellt wurde, kann jede teilnehmende Person mithilfe der entsprechenden Kennung individuell nachsehen, wem sie zugeteilt wurde.",
+					"Die Anwendung ermöglicht es der Administratorin oder dem Administrator außerdem, die Teilnehmerliste, die jeweiligen Kennungen und den Zugriffsstatus der Teilnehmenden auf ihre Zuteilung einzusehen."
+				]
+			},
+			"access": {
+				"title": "3. Zugang und Nutzungsbedingungen",
+				"paragraphs": [
+					"Der Zugang zur Anwendung ist öffentlich und kostenlos. Die Verwaltungsfunktionen und die Erstellung von Wichtelaktionen sind jedoch durch Zugangsdaten geschützt.",
+					"Zum Zeitpunkt der Veröffentlichung dieses Impressums stehen die Zugangsdaten für die Administration ausschließlich unter der Kontrolle des Betreibers der Anwendung.",
+					"Die teilnehmenden Personen dürfen ausschließlich die ihnen mitgeteilte Kennung verwenden, um ihre Zuteilung einzusehen. Jede Nutzerin und jeder Nutzer verpflichtet sich, die Anwendung rechtmäßig, verantwortungsbewusst und entsprechend ihrem vorgesehenen Zweck zu verwenden.",
+					"Es ist untersagt, die Anwendung zur Eingabe rechtswidriger Inhalte zu verwenden, ohne Berechtigung auf eingeschränkte Funktionen zuzugreifen, Auslosungen zu manipulieren oder den Betrieb des Dienstes zu beeinträchtigen."
+				]
+			},
+			"responsibility": {
+				"title": "4. Haftung und Verfügbarkeit des Dienstes",
+				"paragraphs": [
+					"Der Betreiber bemüht sich, die Anwendung verfügbar zu halten und einen ordnungsgemäßen Betrieb sicherzustellen. Eine unterbrechungsfreie und fehlerfreie Verfügbarkeit des Dienstes wird jedoch nicht garantiert.",
+					"Der Betreiber kann bei Bedarf Wartungsarbeiten, Aktualisierungen und Änderungen durchführen oder den Dienst aus technischen, sicherheitsrelevanten oder betrieblichen Gründen vorübergehend unterbrechen.",
+					"Der Betreiber haftet nicht für Schäden, die durch eine unsachgemäße Nutzung der Anwendung durch die Nutzer entstehen, unbeschadet solcher Haftungspflichten, die nach geltendem Recht nicht ausgeschlossen werden können.",
+					"Die von der Anwendung angezeigten Informationen und Zuteilungen hängen von den bei der Erstellung der jeweiligen Wichtelaktion eingegebenen Daten ab. Der Betreiber übernimmt keine Gewähr für die Richtigkeit der von der Administratorin oder dem Administrator eingegebenen Namen, Spitznamen oder sonstigen Angaben."
+				]
+			},
+			"intellectualProperty": {
+				"title": "5. Geistiges Eigentum",
+				"paragraphs": [
+					"Sofern nicht anders angegeben, sind das Design, die Struktur, der Quellcode, die grafischen Elemente, die Texte und alle sonstigen eigenen Inhalte der Anwendung durch die geltenden Vorschriften zum Schutz des geistigen und gewerblichen Eigentums geschützt.",
+					"Die Vervielfältigung, Verbreitung, Veränderung oder Verwertung dieser Elemente ist ohne vorherige Zustimmung des Rechteinhabers nicht gestattet, sofern dies nicht gesetzlich ausdrücklich erlaubt ist."
+				]
+			},
+			"thirdParties": {
+				"title": "6. Dienste Dritter",
+				"paragraphs": [
+					"Die Anwendung nutzt Infrastruktur- und Hostingdienste von Amazon Web Services (AWS) für ihre Veröffentlichung und ihren Betrieb.",
+					"Die von der Anwendung genutzte AWS-Infrastruktur ist in der Region eu-north-1 (Europe - Stockholm) konfiguriert.",
+					"Für Dienste Dritter gelten außerdem deren eigene Geschäftsbedingungen und Richtlinien. Der Betreiber hat keine Kontrolle über externe Dienste und kann deren dauerhafte Verfügbarkeit nicht gewährleisten."
+				]
+			},
+			"privacy": {
+				"title": "7. Schutz personenbezogener Daten",
+				"paragraphs": [
+					"Die Nutzung der Anwendung kann die Verarbeitung personenbezogener Daten umfassen, beispielsweise Teilnehmerkennungen sowie Namen oder Spitznamen, die zur Organisation der Wichtelaktionen eingegeben werden.",
+					"Ausführliche Informationen über die verarbeiteten Daten, die Verarbeitungszwecke, die Rechtsgrundlage, die Speicherfristen, die Empfänger und die Rechte der Nutzerinnen und Nutzer sind in der Datenschutzerklärung zu finden.",
+					"Informationen über die Verarbeitung personenbezogener Daten findest du in unserer Datenschutzerklärung."
+				],
+				"link": "Datenschutzerklärung"
+			},
+			"law": {
+				"title": "8. Anwendbares Recht",
+				"paragraphs": [
+					"Dieses Impressum unterliegt dem geltenden Recht der Bundesrepublik Deutschland sowie den einschlägigen Rechtsvorschriften der Europäischen Union.",
+					"Alle Streitigkeiten im Zusammenhang mit der Anwendung werden vor den zuständigen Gerichten gemäß den geltenden gesetzlichen Bestimmungen geklärt."
+				]
+			},
+			"contact": {
+				"title": "9. Kontakt",
+				"paragraphs": [
+					"Bei Fragen zu diesem Impressum oder zum Betrieb der Anwendung kannst du den Betreiber unter folgender E-Mail-Adresse kontaktieren:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	}
+}
