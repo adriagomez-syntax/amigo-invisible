@@ -6,6 +6,7 @@ import { getPostgresPool } from "./pool.postgres"
 import routerInvisible from "./invisible/invisible.routes"
 import routerAdmin from "./admin/admin.routes"
 import { requireApiKey } from "./middleware/auth.middleware"
+import cookieParser from "cookie-parser"
 
 const app = express()
 app.use(express.json())
@@ -14,6 +15,7 @@ app.use(cors({
     methods: ["GET", "POST", "DELETE"],
     credentials: true
 }))
+app.use(cookieParser())
 
 app.use(logger)
 
