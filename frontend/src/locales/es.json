@@ -123,7 +123,7 @@
 				"email": "arakardian@hotmail.com"
 			}
 		}
-		},
+	},
 	"terms": {
 		"title": "Términos y condiciones",
 		"subtitle": "Condiciones que regulan el acceso y la utilización de esta aplicación.",
@@ -257,134 +257,162 @@
 			}
 		}
 	},
-	"terms": {
-		"title": "Allgemeine Geschäftsbedingungen",
-		"subtitle": "Bedingungen für den Zugang zu und die Nutzung dieser Anwendung.",
-		"lastUpdated": "Letzte Aktualisierung: 22. Dezember 2026",
+	"privacy": {
+		"title": "Política de privacidad",
+		"subtitle": "Información sobre cómo se recopilan, utilizan, almacenan y protegen los datos personales al utilizar la aplicación.",
+		"lastUpdated": "Última actualización: 22 de diciembre de 2026",
 		"sections": {
-			"general": {
-				"title": "1. Allgemeine Informationen",
+			"responsible": {
+				"title": "1. Responsable del tratamiento",
+				"nameLabel": "Titular:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Dirección postal:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt, Alemania",
+				"emailLabel": "Correo electrónico:",
+				"email": "arakardian@hotmail.com",
+				"intro": "El responsable del tratamiento de los datos personales recogidos a través de esta aplicación es el titular de la misma, que actúa como persona física y decide los fines y medios del tratamiento.",
+				"info": "El titular es también el único administrador de la aplicación y de los sorteos creados a través de ella."
+			},
+			"dataCollected": {
+				"title": "2. Datos personales tratados",
+				"intro": "Para prestar el servicio de organización de sorteos de Amigo Invisible, la aplicación puede tratar las siguientes categorías de datos:",
+				"items": [
+					{
+						"title": "Nombres o motes de los participantes",
+						"description": "Los nombres o motes introducidos por el organizador para identificar a las personas que participan en un sorteo."
+					},
+					{
+						"title": "Identificadores individuales",
+						"description": "Códigos únicos generados para cada participante y utilizados para consultar su asignación."
+					},
+					{
+						"title": "Identificadores de sorteos",
+						"description": "Códigos o identificadores que permiten distinguir y gestionar los diferentes sorteos."
+					},
+					{
+						"title": "Asignaciones del sorteo",
+						"description": "La relación entre cada participante y la persona a la que debe hacer un regalo."
+					},
+					{
+						"title": "Estado de consulta",
+						"description": "Información que indica si un participante ha consultado su asignación."
+					},
+					{
+						"title": "Datos técnicos de funcionamiento",
+						"description": "La aplicación genera registros técnicos (logs) que contienen parámetros de las peticiones recibidas y las respuestas enviadas por la API. No se almacenan direcciones IP como parte de estos registros."
+					},
+					{
+						"title": "Fecha y hora de creación",
+						"description": "Se almacena la fecha y hora en la que se crea cada sorteo."
+					}
+				],
+				"closing": "La aplicación no solicita directamente datos como direcciones postales, números de teléfono, documentos de identidad o direcciones de correo electrónico de los participantes."
+			},
+			"purposes": {
+				"title": "3. Finalidades del tratamiento",
 				"paragraphs": [
-					"Diese Allgemeinen Geschäftsbedingungen regeln den Zugang zu und die Nutzung dieser Anwendung, die dazu dient, die Organisation und Teilnahme an Wichtelaktionen zu erleichtern.",
-					"Die Anwendung wird von einer in Deutschland ansässigen natürlichen Person betrieben, deren Identifikations- und Kontaktdaten im Impressum angegeben sind.",
-					"Mit dem Zugriff auf und der Nutzung der Anwendung bestätigt der Nutzer, dass er die Möglichkeit hatte, diese Allgemeinen Geschäftsbedingungen einzusehen, und verpflichtet sich, die Anwendung gemäß den hierin festgelegten Bestimmungen zu nutzen."
+					"Los datos personales se utilizan exclusivamente para proporcionar y mantener las funcionalidades de la aplicación.",
+					"En particular, se utilizan para crear y gestionar sorteos, identificar a los participantes, generar y consultar las asignaciones, registrar si una asignación ha sido consultada y mantener el correcto funcionamiento técnico del servicio.",
+					"Los registros técnicos pueden utilizarse para diagnosticar errores, supervisar el funcionamiento de la API y detectar problemas técnicos o usos indebidos.",
+					"Los datos no se utilizan para enviar publicidad, realizar perfiles comerciales ni enviar comunicaciones promocionales."
 				]
 			},
-			"service": {
-				"title": "2. Beschreibung des Dienstes",
+			"legalBasis": {
+				"title": "4. Base jurídica del tratamiento",
 				"paragraphs": [
-					"Die Anwendung ermöglicht es, Wichtelaktionen auf einfache Weise zu organisieren und daran teilzunehmen.",
-					"Die Administratorin oder der Administrator kann eine Wichtelaktion erstellen, indem die Namen oder Spitznamen der Teilnehmenden eingegeben werden. Nach der Erstellung der Auslosung weist das System jeder teilnehmenden Person eine andere Person zu, die sie beschenken soll.",
-					"Jede teilnehmende Person kann ihre Zuteilung individuell einsehen, indem sie die von der organisierenden Person mitgeteilte Kennung eingibt.",
-					"Die Anwendung ermöglicht es der Administratorin oder dem Administrator, die Teilnehmerliste, die jeweiligen Kennungen und den Status der Einsichtnahme in die Zuteilungen einzusehen.",
-					"Die Anwendung organisiert keine persönlichen Treffen, übernimmt weder den Kauf noch die Lieferung von Geschenken und greift nicht in die Beziehungen zwischen den Teilnehmenden ein."
-				]
-			},
-			"eligibility": {
-				"title": "3. Nutzer und Zugang",
-				"paragraphs": [
-					"Die Anwendung richtet sich an die Allgemeinheit und legt kein bestimmtes Mindestalter für ihre Nutzung fest.",
-					"Minderjährige müssen den Dienst entsprechend ihrem Reifegrad und gegebenenfalls unter Anleitung und Aufsicht ihrer Eltern, Erziehungsberechtigten oder gesetzlichen Vertreter nutzen.",
-					"Um eine Zuteilung einzusehen, ist weder die Erstellung eines Benutzerkontos noch die Angabe eines Passworts erforderlich. Der Zugang zu den Verwaltungsfunktionen ist durch Zugangsdaten beschränkt.",
-					"Der Nutzer verpflichtet sich, die Anwendung rechtmäßig, verantwortungsbewusst und entsprechend ihrem vorgesehenen Zweck zu nutzen."
-				]
-			},
-			"freeService": {
-				"title": "4. Kostenlose Nutzung des Dienstes",
-				"paragraphs": [
-					"Die Nutzung der Anwendung ist kostenlos.",
-					"Derzeit bietet die Anwendung weder kostenpflichtige Abonnements noch In-App-Käufe oder kostenpflichtige Dienste an.",
-					"Die Anwendung zeigt im Rahmen ihres Betriebs keine Werbung an.",
-					"Der Betreiber übernimmt keine Gewähr dafür, dass diese kommerziellen Bedingungen auch in Zukunft unverändert bleiben. Wesentliche Änderungen werden mitgeteilt und diese Allgemeinen Geschäftsbedingungen gegebenenfalls entsprechend aktualisiert."
+					"El tratamiento de los datos se basa, según el caso, en la necesidad de prestar el servicio solicitado por el usuario y ejecutar las funcionalidades de la aplicación, de conformidad con el artículo 6.1.b del Reglamento General de Protección de Datos (RGPD).",
+					"Determinados tratamientos técnicos necesarios para garantizar la seguridad, disponibilidad y correcto funcionamiento de la aplicación pueden basarse en el interés legítimo del responsable, de conformidad con el artículo 6.1.f del RGPD.",
+					"Cuando resulte necesario, el tratamiento se realizará sobre la base de otras causas de legitimación previstas en la normativa aplicable."
 				]
 			},
 			"organizer": {
-				"title": "5. Verantwortlichkeiten der organisierenden Person",
+				"title": "5. Datos introducidos por el organizador",
 				"paragraphs": [
-					"Die Person, die eine Wichtelaktion erstellt, handelt als organisierende Person und ist für die von ihr eingegebenen Daten verantwortlich, einschließlich der Namen oder Spitznamen der Teilnehmenden.",
-					"Die organisierende Person muss vor der Erstellung der Auslosung überprüfen, ob die eingegebenen Daten korrekt sind.",
-					"Die organisierende Person ist dafür verantwortlich, jeder teilnehmenden Person die entsprechende Kennung mitzuteilen und dabei sicherzustellen, dass dies auf sichere und vertrauliche Weise geschieht.",
-					"Mithilfe der Kennungen können die individuellen Zuteilungen eingesehen werden. Jede Person, die die Kennung einer anderen teilnehmenden Person erhält, kann die mit dieser Kennung verbundene Zuteilung einsehen.",
-					"Aus diesem Grund muss die organisierende Person die erforderlichen Vorsichtsmaßnahmen treffen, um zu verhindern, dass Kennungen an unbefugte Personen weitergegeben werden.",
-					"Der Betreiber der Anwendung übernimmt keine Verantwortung für Fehler aufgrund falscher Angaben der organisierenden Person oder für die unsachgemäße Offenlegung oder Weitergabe von Kennungen durch diese Person."
+					"El organizador es quien introduce los nombres o motes de los participantes y crea el sorteo. Por tanto, debe asegurarse de que dispone de una base legítima para introducir y utilizar esos datos.",
+					"El organizador debe informar a los participantes de que sus datos se utilizarán para organizar el sorteo y facilitarles esta Política de privacidad.",
+					"El titular de la aplicación no puede comprobar de forma independiente la exactitud de los nombres o motes introducidos ni las circunstancias en las que se han obtenido."
 				]
 			},
-			"participants": {
-				"title": "6. Verantwortlichkeiten der Teilnehmenden",
+			"access": {
+				"title": "6. Acceso a las asignaciones mediante identificador",
 				"paragraphs": [
-					"Jede teilnehmende Person darf ausschließlich die von der organisierenden Person mitgeteilte Kennung verwenden.",
-					"Die Teilnehmenden müssen ihre Kennungen vertraulich behandeln und dürfen diese nicht an andere Personen weitergeben.",
-					"Die Teilnehmenden dürfen weder versuchen, auf Verwaltungsfunktionen zuzugreifen, noch sich durch unbefugte Verfahren Kennungen anderer Personen zu beschaffen oder den Betrieb der Anwendung zu beeinträchtigen.",
-					"Die Nutzung der Anwendung zu anderen Zwecken als der Einsichtnahme in die eigene Zuteilung oder für rechtswidrige Aktivitäten ist untersagt."
+					"Cada participante recibe un identificador individual que permite consultar su asignación.",
+					"Cualquier persona que tenga acceso a un identificador válido puede utilizarlo para consultar la asignación asociada a ese identificador. Por este motivo, el organizador es responsable de distribuir los identificadores de forma confidencial y segura.",
+					"Los participantes deben evitar compartir sus identificadores con personas no autorizadas."
 				]
 			},
-			"draws": {
-				"title": "7. Erstellung und Löschung von Wichtelaktionen",
+			"storage": {
+				"title": "7. Almacenamiento y conservación de los datos",
 				"paragraphs": [
-					"Nach der Erstellung einer Wichtelaktion können die daraus resultierenden Zuteilungen innerhalb der Anwendung nicht einzeln geändert werden.",
-					"Falls eine Wichtelaktion korrigiert werden muss, kann die Administratorin oder der Administrator sie vollständig löschen und gegebenenfalls eine neue erstellen.",
-					"Die Löschung einer Wichtelaktion umfasst die Entfernung der zugehörigen Daten aus der operativen Datenbank der Anwendung gemäß der technischen Funktionsweise des Dienstes.",
-					"Die Löschung bedeutet nicht zwangsläufig, dass vorhandene Sicherungskopien oder technische Protokolle, die aus Sicherheits-, Wartungs- oder Wiederherstellungsgründen vorübergehend gespeichert sein können, sofort entfernt werden.",
-					"Der Betreiber garantiert nicht, dass Wichtelaktionen oder deren Ergebnisse für einen bestimmten Zeitraum gespeichert bleiben. Nach der Löschung einer Wichtelaktion können deren Zuteilungen dauerhaft nicht mehr verfügbar sein."
+					"Los datos necesarios para el funcionamiento de la aplicación se almacenan en la infraestructura de Amazon Web Services (AWS), mediante un servidor EC2 ubicado en la región eu-north-1 (Europe - Stockholm).",
+					"La infraestructura tiene un periodo de funcionamiento previsto de hasta seis meses. Al finalizar dicho periodo, está previsto que se elimine la infraestructura completa y, con ella, los datos y registros almacenados en ella.",
+					"No se ha previsto una eliminación individual automática de los sorteos en una fecha concreta. La conservación de los datos depende del ciclo de vida de la infraestructura.",
+					"El titular no garantiza que todas las copias técnicas, registros auxiliares o posibles copias de seguridad se eliminen de forma inmediata o simultánea. Los procesos de eliminación de los proveedores de infraestructura pueden estar sujetos a sus propios plazos y procedimientos."
 				]
 			},
-			"availability": {
-				"title": "8. Verfügbarkeit, Wartung und Änderungen",
+			"localStorage": {
+				"title": "8. Almacenamiento local y preferencias",
 				"paragraphs": [
-					"Der Betreiber bemüht sich, die Anwendung verfügbar und betriebsbereit zu halten, garantiert jedoch keinen unterbrechungsfreien, dauerhaften oder fehlerfreien Betrieb.",
-					"Die Anwendung ist von Infrastruktur- und Hostingdiensten Dritter abhängig. Ihre Verfügbarkeit kann daher auch durch Umstände beeinträchtigt werden, die außerhalb der Kontrolle des Betreibers liegen.",
-					"Der Betreiber behält sich das Recht vor, bei Bedarf Wartungsarbeiten, Aktualisierungen, technische Änderungen oder vorübergehende Unterbrechungen durchzuführen.",
-					"Der Betreiber kann die Anwendung jederzeit aus technischen, wirtschaftlichen oder sicherheitsrelevanten Gründen oder nach eigenem Ermessen ganz oder teilweise ändern, aussetzen oder einstellen.",
-					"Der Betreiber wird sich bemühen, über wesentliche Unterbrechungen oder Änderungen zu informieren, sofern die Umstände dies zulassen. Daraus ergibt sich jedoch keine Verpflichtung, den Dienst auf unbestimmte Zeit verfügbar zu halten."
+					"La aplicación utiliza el almacenamiento local del navegador (localStorage) para recordar determinadas preferencias del usuario.",
+					"En concreto, se almacenan la preferencia de idioma y el tema visual seleccionado (claro u oscuro).",
+					"Estos datos se guardan en el dispositivo del usuario y no se utilizan para identificarlo ni para realizar seguimiento publicitario.",
+					"El usuario puede eliminar estos datos desde la configuración de su navegador. Si lo hace, la aplicación podrá volver a utilizar sus valores predeterminados."
 				]
 			},
-			"prohibited": {
-				"title": "9. Unzulässige Nutzungen",
+			"thirdParties": {
+				"title": "9. Proveedores y terceros",
 				"paragraphs": [
-					"Die Nutzung der Anwendung zu rechtswidrigen Zwecken oder entgegen diesen Allgemeinen Geschäftsbedingungen ist untersagt.",
-					"Es ist nicht gestattet, ohne Berechtigung auf Verwaltungsfunktionen oder Informationen anderer Teilnehmender zuzugreifen.",
-					"Es ist nicht gestattet, den Betrieb, die Sicherheit oder die Verfügbarkeit der Anwendung zu manipulieren, zu verändern, zu beeinträchtigen oder zu gefährden.",
-					"Ebenso ist es untersagt, Daten Dritter ohne eine rechtmäßige Grundlage oder in einer Weise einzugeben, die deren Rechte verletzt."
+					"La aplicación utiliza Amazon Web Services (AWS) como proveedor de infraestructura y alojamiento, concretamente un servidor EC2 situado en la región eu-north-1 (Europe - Stockholm).",
+					"AWS puede tratar datos personales en la medida necesaria para proporcionar los servicios de infraestructura contratados, de acuerdo con sus condiciones y compromisos de protección de datos.",
+					"Los datos no se venden ni se ceden a terceros para fines publicitarios o comerciales. Tampoco se utilizan servicios de publicidad ni herramientas de analítica publicitaria.",
+					"El uso de proveedores de infraestructura puede implicar operaciones técnicas de tratamiento de datos por cuenta del responsable."
 				]
 			},
-			"liability": {
-				"title": "10. Haftung",
+			"transfers": {
+				"title": "10. Transferencias internacionales",
 				"paragraphs": [
-					"Der Betreiber unternimmt angemessene Anstrengungen, um den ordnungsgemäßen Betrieb der Anwendung sicherzustellen. Er garantiert jedoch nicht, dass die Zuteilungen, die von den organisierenden Personen eingegebenen Daten oder die Verfügbarkeit des Dienstes fehlerfrei sind.",
-					"Der Betreiber haftet nicht für Probleme, die durch falsche Angaben der organisierenden Person, die unsachgemäße Weitergabe von Kennungen oder die unbefugte Verwendung von Kennungen durch Dritte entstehen.",
-					"Der Betreiber haftet ebenfalls nicht für Vereinbarungen, Streitigkeiten, Geschenke, Kosten oder sonstige Beziehungen, die zwischen den Teilnehmenden einer Wichtelaktion entstehen können.",
-					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schließt die Haftung des Betreibers aus oder beschränkt sie, sofern ein solcher Ausschluss oder eine solche Beschränkung nach geltendem Recht unzulässig ist. Dies gilt insbesondere für Fälle von Vorsatz, grober Fahrlässigkeit oder Personenschäden, soweit zutreffend."
+					"La infraestructura principal de la aplicación está configurada en la región eu-north-1 de AWS, situada en Estocolmo (Suecia), dentro del Espacio Económico Europeo.",
+					"La ubicación de la infraestructura principal no permite garantizar por sí sola que ningún dato pueda ser tratado desde otros países por el proveedor o sus subencargados.",
+					"Cuando se produzca una transferencia internacional de datos personales, se aplicarán las garantías y mecanismos exigidos por el RGPD."
 				]
 			},
-			"privacy": {
-				"title": "11. Datenschutz",
+			"security": {
+				"title": "11. Seguridad de los datos",
 				"paragraphs": [
-					"Die Nutzung der Anwendung kann die Verarbeitung personenbezogener Daten umfassen, darunter die Namen oder Spitznamen der Teilnehmenden, Kennungen und Daten über die Einsichtnahme in die Zuteilungen.",
-					"Die Verarbeitung dieser Daten unterliegt der Datenschutzerklärung, die ausführliche Informationen über die Verarbeitungszwecke, Rechtsgrundlagen, Speicherfristen, Dienstleister und die Rechte der betroffenen Personen enthält.",
-					"Der Nutzer kann diese Informationen in der Datenschutzerklärung einsehen."
-				],
-				"link": "Datenschutzerklärung aufrufen"
+					"El titular adopta medidas técnicas y organizativas razonables para proteger los datos personales frente a accesos no autorizados, pérdida, alteración o divulgación indebida.",
+					"No obstante, ningún sistema informático o transmisión de datos a través de Internet puede garantizar una seguridad absoluta.",
+					"Los identificadores individuales deben tratarse como información confidencial, ya que permiten acceder a la asignación correspondiente."
+				]
+			},
+			"rights": {
+				"title": "12. Derechos de las personas interesadas",
+				"paragraphs": [
+					"De acuerdo con el RGPD y la normativa aplicable, las personas interesadas pueden ejercer, cuando corresponda, los derechos de acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad de sus datos.",
+					"Para ejercer estos derechos, pueden dirigirse al responsable del tratamiento mediante la dirección de correo electrónico indicada en esta política.",
+					"El responsable podrá solicitar información adicional razonable para verificar la identidad del solicitante y localizar los datos correspondientes.",
+					"Las personas interesadas también tienen derecho a presentar una reclamación ante una autoridad de control de protección de datos, especialmente en el Estado miembro de su residencia habitual, lugar de trabajo o lugar de la presunta infracción."
+				]
+			},
+			"minors": {
+				"title": "13. Menores de edad",
+				"paragraphs": [
+					"La aplicación puede utilizarse para organizar actividades de Amigo Invisible en las que participen personas de distintas edades.",
+					"La aplicación no establece una edad mínima específica. No obstante, cuando participen menores, los organizadores, padres o tutores deberán asegurarse de que el tratamiento de sus datos se realiza de forma adecuada y conforme a la normativa aplicable.",
+					"No se solicita deliberadamente información adicional sobre los menores más allá de los datos necesarios para organizar el sorteo."
+				]
 			},
 			"changes": {
-				"title": "12. Änderungen der Allgemeinen Geschäftsbedingungen",
+				"title": "14. Modificaciones de esta política",
 				"paragraphs": [
-					"Der Betreiber kann diese Allgemeinen Geschäftsbedingungen bei Bedarf aktualisieren, beispielsweise aufgrund technischer, funktionaler oder rechtlicher Änderungen.",
-					"Die jeweils gültige Fassung ist auf dieser Seite verfügbar und enthält das Datum der letzten Aktualisierung.",
-					"Bei wesentlichen Änderungen wird sich der Betreiber bemühen, die Nutzer durch einen gut sichtbaren Hinweis innerhalb der Anwendung darüber zu informieren."
-				]
-			},
-			"law": {
-				"title": "13. Anwendbares Recht",
-				"paragraphs": [
-					"Diese Allgemeinen Geschäftsbedingungen unterliegen dem deutschen Recht sowie den einschlägigen Rechtsvorschriften der Europäischen Union.",
-					"Alle daraus entstehenden Streitigkeiten werden vor den zuständigen Gerichten gemäß den geltenden gesetzlichen Bestimmungen geklärt.",
-					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schränkt die Rechte ein, die den Nutzern aufgrund zwingender Verbraucherschutzvorschriften oder anderer anwendbarer gesetzlicher Bestimmungen zustehen."
+					"El titular puede modificar esta Política de privacidad para adaptarla a cambios técnicos, operativos o legales.",
+					"La versión vigente estará disponible en esta misma página e incluirá la fecha de su última actualización.",
+					"Se recomienda consultar periódicamente esta política para conocer cualquier modificación."
 				]
 			},
 			"contact": {
-				"title": "14. Kontakt",
+				"title": "15. Contacto",
 				"paragraphs": [
-					"Bei Fragen zu diesen Allgemeinen Geschäftsbedingungen oder zur Nutzung der Anwendung kannst du den Betreiber kontaktieren:"
+					"Para cualquier consulta relacionada con esta Política de privacidad o para ejercer los derechos de protección de datos, puedes contactar con el responsable del tratamiento en la siguiente dirección:"
 				],
 				"email": "arakardian@hotmail.com"
 			}

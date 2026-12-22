@@ -124,5 +124,299 @@
 				"email": "arakardian@hotmail.com"
 			}
 		}
+	},
+	"terms": {
+		"title": "Allgemeine Geschäftsbedingungen",
+		"subtitle": "Bedingungen für den Zugang zu und die Nutzung dieser Anwendung.",
+		"lastUpdated": "Letzte Aktualisierung: 22. Dezember 2026",
+		"sections": {
+			"general": {
+				"title": "1. Allgemeine Informationen",
+				"paragraphs": [
+					"Diese Allgemeinen Geschäftsbedingungen regeln den Zugang zu und die Nutzung dieser Anwendung, die dazu dient, die Organisation und Teilnahme an Wichtelaktionen zu erleichtern.",
+					"Die Anwendung wird von einer in Deutschland ansässigen natürlichen Person betrieben, deren Identifikations- und Kontaktdaten im Impressum angegeben sind.",
+					"Mit dem Zugriff auf und der Nutzung der Anwendung bestätigt der Nutzer, dass er die Möglichkeit hatte, diese Allgemeinen Geschäftsbedingungen einzusehen, und verpflichtet sich, die Anwendung gemäß den hierin festgelegten Bestimmungen zu nutzen."
+				]
+			},
+			"service": {
+				"title": "2. Beschreibung des Dienstes",
+				"paragraphs": [
+					"Die Anwendung ermöglicht es, Wichtelaktionen auf einfache Weise zu organisieren und daran teilzunehmen.",
+					"Die Administratorin oder der Administrator kann eine Wichtelaktion erstellen, indem die Namen oder Spitznamen der Teilnehmenden eingegeben werden. Nach der Erstellung der Auslosung weist das System jeder teilnehmenden Person eine andere Person zu, die sie beschenken soll.",
+					"Jede teilnehmende Person kann ihre Zuteilung individuell einsehen, indem sie die von der organisierenden Person mitgeteilte Kennung eingibt.",
+					"Die Anwendung ermöglicht es der Administratorin oder dem Administrator, die Teilnehmerliste, die jeweiligen Kennungen und den Status der Einsichtnahme in die Zuteilungen einzusehen.",
+					"Die Anwendung organisiert keine persönlichen Treffen, übernimmt weder den Kauf noch die Lieferung von Geschenken und greift nicht in die Beziehungen zwischen den Teilnehmenden ein."
+				]
+			},
+			"eligibility": {
+				"title": "3. Nutzer und Zugang",
+				"paragraphs": [
+					"Die Anwendung richtet sich an die Allgemeinheit und legt kein bestimmtes Mindestalter für ihre Nutzung fest.",
+					"Minderjährige müssen den Dienst entsprechend ihrem Reifegrad und gegebenenfalls unter Anleitung und Aufsicht ihrer Eltern, Erziehungsberechtigten oder gesetzlichen Vertreter nutzen.",
+					"Um eine Zuteilung einzusehen, ist weder die Erstellung eines Benutzerkontos noch die Angabe eines Passworts erforderlich. Der Zugang zu den Verwaltungsfunktionen ist durch Zugangsdaten beschränkt.",
+					"Der Nutzer verpflichtet sich, die Anwendung rechtmäßig, verantwortungsbewusst und entsprechend ihrem vorgesehenen Zweck zu nutzen."
+				]
+			},
+			"freeService": {
+				"title": "4. Kostenlose Nutzung des Dienstes",
+				"paragraphs": [
+					"Die Nutzung der Anwendung ist kostenlos.",
+					"Derzeit bietet die Anwendung weder kostenpflichtige Abonnements noch In-App-Käufe oder kostenpflichtige Dienste an.",
+					"Die Anwendung zeigt im Rahmen ihres Betriebs keine Werbung an.",
+					"Der Betreiber übernimmt keine Gewähr dafür, dass diese kommerziellen Bedingungen auch in Zukunft unverändert bleiben. Wesentliche Änderungen werden mitgeteilt und diese Allgemeinen Geschäftsbedingungen gegebenenfalls entsprechend aktualisiert."
+				]
+			},
+			"organizer": {
+				"title": "5. Verantwortlichkeiten der organisierenden Person",
+				"paragraphs": [
+					"Die Person, die eine Wichtelaktion erstellt, handelt als organisierende Person und ist für die von ihr eingegebenen Daten verantwortlich, einschließlich der Namen oder Spitznamen der Teilnehmenden.",
+					"Die organisierende Person muss vor der Erstellung der Auslosung überprüfen, ob die eingegebenen Daten korrekt sind.",
+					"Die organisierende Person ist dafür verantwortlich, jeder teilnehmenden Person die entsprechende Kennung mitzuteilen und dabei sicherzustellen, dass dies auf sichere und vertrauliche Weise geschieht.",
+					"Mithilfe der Kennungen können die individuellen Zuteilungen eingesehen werden. Jede Person, die die Kennung einer anderen teilnehmenden Person erhält, kann die mit dieser Kennung verbundene Zuteilung einsehen.",
+					"Aus diesem Grund muss die organisierende Person die erforderlichen Vorsichtsmaßnahmen treffen, um zu verhindern, dass Kennungen an unbefugte Personen weitergegeben werden.",
+					"Der Betreiber der Anwendung übernimmt keine Verantwortung für Fehler aufgrund falscher Angaben der organisierenden Person oder für die unsachgemäße Offenlegung oder Weitergabe von Kennungen durch diese Person."
+				]
+			},
+			"participants": {
+				"title": "6. Verantwortlichkeiten der Teilnehmenden",
+				"paragraphs": [
+					"Jede teilnehmende Person darf ausschließlich die von der organisierenden Person mitgeteilte Kennung verwenden.",
+					"Die Teilnehmenden müssen ihre Kennungen vertraulich behandeln und dürfen diese nicht an andere Personen weitergeben.",
+					"Die Teilnehmenden dürfen weder versuchen, auf Verwaltungsfunktionen zuzugreifen, noch sich durch unbefugte Verfahren Kennungen anderer Personen zu beschaffen oder den Betrieb der Anwendung zu beeinträchtigen.",
+					"Die Nutzung der Anwendung zu anderen Zwecken als der Einsichtnahme in die eigene Zuteilung oder für rechtswidrige Aktivitäten ist untersagt."
+				]
+			},
+			"draws": {
+				"title": "7. Erstellung und Löschung von Wichtelaktionen",
+				"paragraphs": [
+					"Nach der Erstellung einer Wichtelaktion können die daraus resultierenden Zuteilungen innerhalb der Anwendung nicht einzeln geändert werden.",
+					"Falls eine Wichtelaktion korrigiert werden muss, kann die Administratorin oder der Administrator sie vollständig löschen und gegebenenfalls eine neue erstellen.",
+					"Die Löschung einer Wichtelaktion umfasst die Entfernung der zugehörigen Daten aus der operativen Datenbank der Anwendung gemäß der technischen Funktionsweise des Dienstes.",
+					"Die Löschung bedeutet nicht zwangsläufig, dass vorhandene Sicherungskopien oder technische Protokolle, die aus Sicherheits-, Wartungs- oder Wiederherstellungsgründen vorübergehend gespeichert sein können, sofort entfernt werden.",
+					"Der Betreiber garantiert nicht, dass Wichtelaktionen oder deren Ergebnisse für einen bestimmten Zeitraum gespeichert bleiben. Nach der Löschung einer Wichtelaktion können deren Zuteilungen dauerhaft nicht mehr verfügbar sein."
+				]
+			},
+			"availability": {
+				"title": "8. Verfügbarkeit, Wartung und Änderungen",
+				"paragraphs": [
+					"Der Betreiber bemüht sich, die Anwendung verfügbar und betriebsbereit zu halten, garantiert jedoch keinen unterbrechungsfreien, dauerhaften oder fehlerfreien Betrieb.",
+					"Die Anwendung ist von Infrastruktur- und Hostingdiensten Dritter abhängig. Ihre Verfügbarkeit kann daher auch durch Umstände beeinträchtigt werden, die außerhalb der Kontrolle des Betreibers liegen.",
+					"Der Betreiber behält sich das Recht vor, bei Bedarf Wartungsarbeiten, Aktualisierungen, technische Änderungen oder vorübergehende Unterbrechungen durchzuführen.",
+					"Der Betreiber kann die Anwendung jederzeit aus technischen, wirtschaftlichen oder sicherheitsrelevanten Gründen oder nach eigenem Ermessen ganz oder teilweise ändern, aussetzen oder einstellen.",
+					"Der Betreiber wird sich bemühen, über wesentliche Unterbrechungen oder Änderungen zu informieren, sofern die Umstände dies zulassen. Daraus ergibt sich jedoch keine Verpflichtung, den Dienst auf unbestimmte Zeit verfügbar zu halten."
+				]
+			},
+			"prohibited": {
+				"title": "9. Unzulässige Nutzungen",
+				"paragraphs": [
+					"Die Nutzung der Anwendung zu rechtswidrigen Zwecken oder entgegen diesen Allgemeinen Geschäftsbedingungen ist untersagt.",
+					"Es ist nicht gestattet, ohne Berechtigung auf Verwaltungsfunktionen oder Informationen anderer Teilnehmender zuzugreifen.",
+					"Es ist nicht gestattet, den Betrieb, die Sicherheit oder die Verfügbarkeit der Anwendung zu manipulieren, zu verändern, zu beeinträchtigen oder zu gefährden.",
+					"Ebenso ist es untersagt, Daten Dritter ohne eine rechtmäßige Grundlage oder in einer Weise einzugeben, die deren Rechte verletzt."
+				]
+			},
+			"liability": {
+				"title": "10. Haftung",
+				"paragraphs": [
+					"Der Betreiber unternimmt angemessene Anstrengungen, um den ordnungsgemäßen Betrieb der Anwendung sicherzustellen. Er garantiert jedoch nicht, dass die Zuteilungen, die von den organisierenden Personen eingegebenen Daten oder die Verfügbarkeit des Dienstes fehlerfrei sind.",
+					"Der Betreiber haftet nicht für Probleme, die durch falsche Angaben der organisierenden Person, die unsachgemäße Weitergabe von Kennungen oder die unbefugte Verwendung von Kennungen durch Dritte entstehen.",
+					"Der Betreiber haftet ebenfalls nicht für Vereinbarungen, Streitigkeiten, Geschenke, Kosten oder sonstige Beziehungen, die zwischen den Teilnehmenden einer Wichtelaktion entstehen können.",
+					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schließt die Haftung des Betreibers aus oder beschränkt sie, sofern ein solcher Ausschluss oder eine solche Beschränkung nach geltendem Recht unzulässig ist. Dies gilt insbesondere für Fälle von Vorsatz, grober Fahrlässigkeit oder Personenschäden, soweit zutreffend."
+				]
+			},
+			"privacy": {
+				"title": "11. Datenschutz",
+				"paragraphs": [
+					"Die Nutzung der Anwendung kann die Verarbeitung personenbezogener Daten umfassen, darunter die Namen oder Spitznamen der Teilnehmenden, Kennungen und Daten über die Einsichtnahme in die Zuteilungen.",
+					"Die Verarbeitung dieser Daten unterliegt der Datenschutzerklärung, die ausführliche Informationen über die Verarbeitungszwecke, Rechtsgrundlagen, Speicherfristen, Dienstleister und die Rechte der betroffenen Personen enthält.",
+					"Der Nutzer kann diese Informationen in der Datenschutzerklärung einsehen."
+				],
+				"link": "Datenschutzerklärung aufrufen"
+			},
+			"changes": {
+				"title": "12. Änderungen der Allgemeinen Geschäftsbedingungen",
+				"paragraphs": [
+					"Der Betreiber kann diese Allgemeinen Geschäftsbedingungen bei Bedarf aktualisieren, beispielsweise aufgrund technischer, funktionaler oder rechtlicher Änderungen.",
+					"Die jeweils gültige Fassung ist auf dieser Seite verfügbar und enthält das Datum der letzten Aktualisierung.",
+					"Bei wesentlichen Änderungen wird sich der Betreiber bemühen, die Nutzer durch einen gut sichtbaren Hinweis innerhalb der Anwendung darüber zu informieren."
+				]
+			},
+			"law": {
+				"title": "13. Anwendbares Recht",
+				"paragraphs": [
+					"Diese Allgemeinen Geschäftsbedingungen unterliegen dem deutschen Recht sowie den einschlägigen Rechtsvorschriften der Europäischen Union.",
+					"Alle daraus entstehenden Streitigkeiten werden vor den zuständigen Gerichten gemäß den geltenden gesetzlichen Bestimmungen geklärt.",
+					"Keine Bestimmung dieser Allgemeinen Geschäftsbedingungen schränkt die Rechte ein, die den Nutzern aufgrund zwingender Verbraucherschutzvorschriften oder anderer anwendbarer gesetzlicher Bestimmungen zustehen."
+				]
+			},
+			"contact": {
+				"title": "14. Kontakt",
+				"paragraphs": [
+					"Bei Fragen zu diesen Allgemeinen Geschäftsbedingungen oder zur Nutzung der Anwendung kannst du den Betreiber kontaktieren:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
+	},
+	"privacy": {
+		"title": "Datenschutzerklärung",
+		"subtitle": "Informationen darüber, wie personenbezogene Daten bei der Nutzung der Anwendung erhoben, verwendet, gespeichert und geschützt werden.",
+		"lastUpdated": "Zuletzt aktualisiert: 22. Dezember 2026",
+		"sections": {
+			"responsible": {
+				"title": "1. Verantwortlicher",
+				"nameLabel": "Name:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Postanschrift:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt, Deutschland",
+				"emailLabel": "E-Mail-Adresse:",
+				"email": "arakardian@hotmail.com",
+				"intro": "Verantwortlicher für die Verarbeitung der über diese Anwendung erhobenen personenbezogenen Daten ist deren Betreiber. Dieser handelt als natürliche Person und entscheidet über die Zwecke und Mittel der Verarbeitung.",
+				"info": "Der Betreiber ist außerdem der alleinige Administrator der Anwendung und der darüber erstellten Wichtelaktionen."
+			},
+			"dataCollected": {
+				"title": "2. Verarbeitete personenbezogene Daten",
+				"intro": "Zur Bereitstellung des Dienstes zur Organisation von Wichtelaktionen kann die Anwendung die folgenden Datenkategorien verarbeiten:",
+				"items": [
+					{
+						"title": "Namen oder Spitznamen der Teilnehmer",
+						"description": "Die vom Organisator eingegebenen Namen oder Spitznamen, um die an einer Wichtelaktion teilnehmenden Personen zu identifizieren."
+					},
+					{
+						"title": "Individuelle Kennungen",
+						"description": "Für jeden Teilnehmer generierte eindeutige Codes, mit denen die jeweilige Zuteilung abgerufen werden kann."
+					},
+					{
+						"title": "Kennungen der Wichtelaktionen",
+						"description": "Codes oder Kennungen, mit denen die verschiedenen Wichtelaktionen unterschieden und verwaltet werden können."
+					},
+					{
+						"title": "Auslosungszuordnungen",
+						"description": "Die Zuordnung jedes Teilnehmers zu der Person, der er ein Geschenk machen soll."
+					},
+					{
+						"title": "Abrufstatus",
+						"description": "Informationen darüber, ob ein Teilnehmer seine Zuteilung bereits abgerufen hat."
+					},
+					{
+						"title": "Technische Betriebsdaten",
+						"description": "Die Anwendung erstellt technische Protokolle (Logs), die Parameter der eingegangenen Anfragen und der von der API gesendeten Antworten enthalten. IP-Adressen werden nicht als Teil dieser Protokolle gespeichert."
+					},
+					{
+						"title": "Erstellungsdatum und -uhrzeit",
+						"description": "Das Datum und die Uhrzeit, zu denen jede Wichtelaktion erstellt wird, werden gespeichert."
+					}
+				],
+				"closing": "Die Anwendung fordert keine Daten wie Postanschriften, Telefonnummern, Ausweisdokumente oder E-Mail-Adressen der Teilnehmer direkt an."
+			},
+			"purposes": {
+				"title": "3. Zwecke der Verarbeitung",
+				"paragraphs": [
+					"Personenbezogene Daten werden ausschließlich verwendet, um die Funktionen der Anwendung bereitzustellen und aufrechtzuerhalten.",
+					"Insbesondere werden sie verwendet, um Wichtelaktionen zu erstellen und zu verwalten, Teilnehmer zu identifizieren, Zuteilungen zu generieren und abzurufen, zu erfassen, ob eine Zuteilung abgerufen wurde, und den ordnungsgemäßen technischen Betrieb des Dienstes sicherzustellen.",
+					"Technische Protokolle können verwendet werden, um Fehler zu diagnostizieren, den Betrieb der API zu überwachen und technische Probleme oder missbräuchliche Nutzung zu erkennen.",
+					"Die Daten werden weder zum Versand von Werbung noch zur Erstellung kommerzieller Profile oder zum Versand von Werbemitteilungen verwendet."
+				]
+			},
+			"legalBasis": {
+				"title": "4. Rechtsgrundlage der Verarbeitung",
+				"paragraphs": [
+					"Die Verarbeitung der Daten erfolgt je nach Fall auf Grundlage der Notwendigkeit, den vom Nutzer angeforderten Dienst bereitzustellen und die Funktionen der Anwendung auszuführen, gemäß Artikel 6 Absatz 1 Buchstabe b der Datenschutz-Grundverordnung (DSGVO).",
+					"Bestimmte technische Verarbeitungsvorgänge, die erforderlich sind, um die Sicherheit, Verfügbarkeit und den ordnungsgemäßen Betrieb der Anwendung zu gewährleisten, können auf dem berechtigten Interesse des Verantwortlichen gemäß Artikel 6 Absatz 1 Buchstabe f der DSGVO beruhen.",
+					"Soweit erforderlich, erfolgt die Verarbeitung auf Grundlage anderer in den geltenden Rechtsvorschriften vorgesehener Rechtsgrundlagen."
+				]
+			},
+			"organizer": {
+				"title": "5. Vom Organisator eingegebene Daten",
+				"paragraphs": [
+					"Der Organisator gibt die Namen oder Spitznamen der Teilnehmer ein und erstellt die Wichtelaktion. Daher muss er sicherstellen, dass eine rechtmäßige Grundlage für die Eingabe und Verwendung dieser Daten besteht.",
+					"Der Organisator muss die Teilnehmer darüber informieren, dass ihre Daten zur Organisation der Wichtelaktion verwendet werden, und ihnen diese Datenschutzerklärung zur Verfügung stellen.",
+					"Der Betreiber der Anwendung kann weder die Richtigkeit der eingegebenen Namen oder Spitznamen noch die Umstände ihrer Erhebung unabhängig überprüfen."
+				]
+			},
+			"access": {
+				"title": "6. Zugriff auf Zuteilungen über eine Kennung",
+				"paragraphs": [
+					"Jeder Teilnehmer erhält eine individuelle Kennung, mit der er seine Zuteilung abrufen kann.",
+					"Jede Person, die Zugriff auf eine gültige Kennung hat, kann diese verwenden, um die mit dieser Kennung verknüpfte Zuteilung abzurufen. Aus diesem Grund ist der Organisator dafür verantwortlich, die Kennungen vertraulich und sicher zu verteilen.",
+					"Die Teilnehmer sollten vermeiden, ihre Kennungen an unbefugte Personen weiterzugeben."
+				]
+			},
+			"storage": {
+				"title": "7. Speicherung und Aufbewahrung der Daten",
+				"paragraphs": [
+					"Die für den Betrieb der Anwendung erforderlichen Daten werden auf der Infrastruktur von Amazon Web Services (AWS) gespeichert, und zwar auf einem EC2-Server in der Region eu-north-1 (Europe - Stockholm).",
+					"Die Infrastruktur ist für eine Betriebsdauer von bis zu sechs Monaten vorgesehen. Nach Ablauf dieses Zeitraums soll die gesamte Infrastruktur einschließlich der darin gespeicherten Daten und Protokolle gelöscht werden.",
+					"Eine automatische individuelle Löschung der Wichtelaktionen zu einem bestimmten Datum ist nicht vorgesehen. Die Aufbewahrung der Daten hängt vom Lebenszyklus der Infrastruktur ab.",
+					"Der Betreiber garantiert nicht, dass alle technischen Kopien, zusätzlichen Protokolle oder möglichen Sicherungskopien sofort oder gleichzeitig gelöscht werden. Die Löschvorgänge der Infrastrukturanbieter können ihren eigenen Fristen und Verfahren unterliegen."
+				]
+			},
+			"localStorage": {
+				"title": "8. Lokale Speicherung und Einstellungen",
+				"paragraphs": [
+					"Die Anwendung verwendet den lokalen Speicher des Browsers (localStorage), um bestimmte Benutzereinstellungen zu speichern.",
+					"Konkret werden die Spracheinstellung und das ausgewählte visuelle Design (hell oder dunkel) gespeichert.",
+					"Diese Daten werden auf dem Gerät des Nutzers gespeichert und weder zu dessen Identifizierung noch für Werbetracking verwendet.",
+					"Der Nutzer kann diese Daten über die Einstellungen seines Browsers löschen. In diesem Fall kann die Anwendung wieder ihre Standardeinstellungen verwenden."
+				]
+			},
+			"thirdParties": {
+				"title": "9. Dienstleister und Dritte",
+				"paragraphs": [
+					"Die Anwendung nutzt Amazon Web Services (AWS) als Infrastruktur- und Hosting-Anbieter, konkret einen EC2-Server in der Region eu-north-1 (Europe - Stockholm).",
+					"AWS kann personenbezogene Daten insoweit verarbeiten, wie dies zur Bereitstellung der vertraglich vereinbarten Infrastrukturdienste erforderlich ist, und zwar gemäß den eigenen Bedingungen und Datenschutzverpflichtungen.",
+					"Die Daten werden nicht zu Werbe- oder kommerziellen Zwecken verkauft oder an Dritte weitergegeben. Ebenso werden keine Werbedienste oder Tools zur Werbeanalyse eingesetzt.",
+					"Die Nutzung von Infrastrukturanbietern kann technische Datenverarbeitungsvorgänge im Auftrag des Verantwortlichen umfassen."
+				]
+			},
+			"transfers": {
+				"title": "10. Internationale Datenübermittlungen",
+				"paragraphs": [
+					"Die Hauptinfrastruktur der Anwendung ist in der AWS-Region eu-north-1 in Stockholm (Schweden) innerhalb des Europäischen Wirtschaftsraums eingerichtet.",
+					"Der Standort der Hauptinfrastruktur allein gewährleistet nicht, dass Daten nicht vom Anbieter oder dessen Unterauftragsverarbeitern aus anderen Ländern verarbeitet werden können.",
+					"Bei einer internationalen Übermittlung personenbezogener Daten werden die von der DSGVO vorgeschriebenen Garantien und Mechanismen angewendet."
+				]
+			},
+			"security": {
+				"title": "11. Datensicherheit",
+				"paragraphs": [
+					"Der Betreiber ergreift angemessene technische und organisatorische Maßnahmen, um personenbezogene Daten vor unbefugtem Zugriff, Verlust, Veränderung oder unzulässiger Offenlegung zu schützen.",
+					"Allerdings kann kein IT-System und keine Datenübertragung über das Internet absolute Sicherheit gewährleisten.",
+					"Individuelle Kennungen müssen als vertrauliche Informationen behandelt werden, da sie den Zugriff auf die entsprechende Zuteilung ermöglichen."
+				]
+			},
+			"rights": {
+				"title": "12. Rechte der betroffenen Personen",
+				"paragraphs": [
+					"Gemäß der DSGVO und den geltenden Rechtsvorschriften können betroffene Personen gegebenenfalls ihre Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit ausüben.",
+					"Zur Ausübung dieser Rechte können sie sich über die in dieser Erklärung angegebene E-Mail-Adresse an den Verantwortlichen wenden.",
+					"Der Verantwortliche kann angemessene zusätzliche Informationen anfordern, um die Identität des Antragstellers zu überprüfen und die betreffenden Daten zu finden.",
+					"Betroffene Personen haben außerdem das Recht, eine Beschwerde bei einer Datenschutzaufsichtsbehörde einzureichen, insbesondere in dem Mitgliedstaat ihres gewöhnlichen Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes."
+				]
+			},
+			"minors": {
+				"title": "13. Minderjährige",
+				"paragraphs": [
+					"Die Anwendung kann zur Organisation von Wichtelaktionen verwendet werden, an denen Personen unterschiedlichen Alters teilnehmen.",
+					"Die Anwendung legt kein bestimmtes Mindestalter fest. Wenn jedoch Minderjährige teilnehmen, müssen die Organisatoren, Eltern oder Erziehungsberechtigten sicherstellen, dass ihre Daten angemessen und gemäß den geltenden Rechtsvorschriften verarbeitet werden.",
+					"Über die zur Organisation der Wichtelaktion erforderlichen Daten hinaus werden bewusst keine zusätzlichen Informationen über Minderjährige angefordert."
+				]
+			},
+			"changes": {
+				"title": "14. Änderungen dieser Datenschutzerklärung",
+				"paragraphs": [
+					"Der Betreiber kann diese Datenschutzerklärung ändern, um sie an technische, betriebliche oder rechtliche Änderungen anzupassen.",
+					"Die aktuelle Version wird auf derselben Seite verfügbar sein und das Datum ihrer letzten Aktualisierung enthalten.",
+					"Es wird empfohlen, diese Datenschutzerklärung regelmäßig aufzurufen, um sich über Änderungen zu informieren."
+				]
+			},
+			"contact": {
+				"title": "15. Kontakt",
+				"paragraphs": [
+					"Bei Fragen zu dieser Datenschutzerklärung oder zur Ausübung von Datenschutzrechten kannst du den Verantwortlichen unter folgender Adresse kontaktieren:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
 	}
 }

@@ -24,10 +24,10 @@ export default function Main() {
 	}
 
 	return (
-		<section className="relative flex-1 w-full flex flex-col items-center justify-center px-5 py-12 christmas-backdrop">
+		<main className="relative flex-1 w-full flex flex-col items-center justify-center px-5 py-12 christmas-backdrop">
 			<Snowfall />
 			<ChristmasDecor />
-			<div className="relative z-10 w-full max-w-xl mx-auto">
+			<section className="relative z-10 w-full max-w-xl mx-auto">
 				<div className="text-center mb-8">
 					<div className="flex justify-center items-center gap-4 mb-5 text-accent-1">
 						<span className="w-12 border-t border-accent-1/50" />
@@ -145,13 +145,13 @@ export default function Main() {
 					<FaStar size={ 9 } />
 					<span className="w-12 border-t border-accent-1/50" />
 				</div>
-			</div>
+			</section>
 			<AssignmentModal
 				open={ Boolean(id && (loading || result !== null)) }
 				loading={ loading }
 				assignment={ result }
 				onClose={ () => navigate("/") }
 			/>
-		</section>
+		</main>
 	)
 }

@@ -257,5 +257,166 @@
 				"email": "arakardian@hotmail.com"
 			}
 		}
+	},
+	"privacy": {
+		"title": "Privacy Policy",
+		"subtitle": "Information about how personal data is collected, used, stored and protected when using the application.",
+		"lastUpdated": "Last updated: December 22, 2026",
+		"sections": {
+			"responsible": {
+				"title": "1. Data Controller",
+				"nameLabel": "Name:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Postal address:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt, Germany",
+				"emailLabel": "Email address:",
+				"email": "arakardian@hotmail.com",
+				"intro": "The data controller responsible for processing the personal data collected through this application is its owner, who acts as an individual and determines the purposes and means of processing.",
+				"info": "The owner is also the sole administrator of the application and of the draws created through it."
+			},
+			"dataCollected": {
+				"title": "2. Personal Data Processed",
+				"intro": "In order to provide the Secret Santa draw organisation service, the application may process the following categories of data:",
+				"items": [
+					{
+						"title": "Participants' names or nicknames",
+						"description": "The names or nicknames entered by the organiser to identify the people taking part in a draw."
+					},
+					{
+						"title": "Individual identifiers",
+						"description": "Unique codes generated for each participant and used to view their assignment."
+					},
+					{
+						"title": "Draw identifiers",
+						"description": "Codes or identifiers that make it possible to distinguish and manage the different draws."
+					},
+					{
+						"title": "Draw assignments",
+						"description": "The relationship between each participant and the person they are required to give a gift to."
+					},
+					{
+						"title": "View status",
+						"description": "Information indicating whether a participant has viewed their assignment."
+					},
+					{
+						"title": "Technical operating data",
+						"description": "The application generates technical logs containing parameters from incoming requests and responses sent by the API. IP addresses are not stored as part of these logs."
+					},
+					{
+						"title": "Creation date and time",
+						"description": "The date and time when each draw is created are stored."
+					}
+				],
+				"closing": "The application does not directly request data such as participants' postal addresses, telephone numbers, identity documents or email addresses."
+			},
+			"purposes": {
+				"title": "3. Purposes of Processing",
+				"paragraphs": [
+					"Personal data is used exclusively to provide and maintain the application's features.",
+					"In particular, it is used to create and manage draws, identify participants, generate and view assignments, record whether an assignment has been viewed, and maintain the proper technical operation of the service.",
+					"Technical logs may be used to diagnose errors, monitor API operation and detect technical issues or improper use.",
+					"Data is not used to send advertising, create commercial profiles or send promotional communications."
+				]
+			},
+			"legalBasis": {
+				"title": "4. Legal Basis for Processing",
+				"paragraphs": [
+					"Depending on the circumstances, data processing is based on the necessity of providing the service requested by the user and performing the application's features, in accordance with Article 6(1)(b) of the General Data Protection Regulation (GDPR).",
+					"Certain technical processing activities necessary to ensure the security, availability and proper operation of the application may be based on the controller's legitimate interests, in accordance with Article 6(1)(f) of the GDPR.",
+					"Where necessary, processing will be carried out on the basis of other legal grounds provided for under applicable legislation."
+				]
+			},
+			"organizer": {
+				"title": "5. Data Entered by the Organiser",
+				"paragraphs": [
+					"The organiser is responsible for entering participants' names or nicknames and creating the draw. Therefore, they must ensure that they have a lawful basis for entering and using this data.",
+					"The organiser must inform participants that their data will be used to organise the draw and provide them with this Privacy Policy.",
+					"The application owner cannot independently verify the accuracy of the names or nicknames entered or the circumstances in which they were obtained."
+				]
+			},
+			"access": {
+				"title": "6. Access to Assignments Using an Identifier",
+				"paragraphs": [
+					"Each participant receives an individual identifier that allows them to view their assignment.",
+					"Anyone who has access to a valid identifier can use it to view the assignment associated with that identifier. For this reason, the organiser is responsible for distributing identifiers confidentially and securely.",
+					"Participants should avoid sharing their identifiers with unauthorised people."
+				]
+			},
+			"storage": {
+				"title": "7. Data Storage and Retention",
+				"paragraphs": [
+					"The data required for the application to operate is stored on Amazon Web Services (AWS) infrastructure, using an EC2 server located in the eu-north-1 region (Europe - Stockholm).",
+					"The infrastructure is expected to operate for up to six months. At the end of this period, the entire infrastructure is expected to be deleted, along with the data and logs stored on it.",
+					"Automatic individual deletion of draws on a specific date has not been provided for. Data retention depends on the infrastructure's life cycle.",
+					"The owner does not guarantee that all technical copies, auxiliary logs or possible backups will be deleted immediately or simultaneously. Deletion processes carried out by infrastructure providers may be subject to their own timelines and procedures."
+				]
+			},
+			"localStorage": {
+				"title": "8. Local Storage and Preferences",
+				"paragraphs": [
+					"The application uses the browser's local storage (localStorage) to remember certain user preferences.",
+					"Specifically, the language preference and selected visual theme (light or dark) are stored.",
+					"This data is saved on the user's device and is not used to identify them or for advertising tracking.",
+					"Users can delete this data through their browser settings. If they do so, the application may revert to its default settings."
+				]
+			},
+			"thirdParties": {
+				"title": "9. Providers and Third Parties",
+				"paragraphs": [
+					"The application uses Amazon Web Services (AWS) as its infrastructure and hosting provider, specifically an EC2 server located in the eu-north-1 region (Europe - Stockholm).",
+					"AWS may process personal data to the extent necessary to provide the contracted infrastructure services, in accordance with its terms and data protection commitments.",
+					"Data is not sold or disclosed to third parties for advertising or commercial purposes. No advertising services or advertising analytics tools are used either.",
+					"Using infrastructure providers may involve technical data processing operations carried out on behalf of the controller."
+				]
+			},
+			"transfers": {
+				"title": "10. International Transfers",
+				"paragraphs": [
+					"The application's main infrastructure is configured in AWS's eu-north-1 region, located in Stockholm (Sweden), within the European Economic Area.",
+					"The location of the main infrastructure does not, by itself, guarantee that no data may be processed from other countries by the provider or its subprocessors.",
+					"Where an international transfer of personal data takes place, the safeguards and mechanisms required by the GDPR will apply."
+				]
+			},
+			"security": {
+				"title": "11. Data Security",
+				"paragraphs": [
+					"The owner adopts reasonable technical and organisational measures to protect personal data against unauthorised access, loss, alteration or improper disclosure.",
+					"However, no computer system or data transmission over the Internet can guarantee absolute security.",
+					"Individual identifiers must be treated as confidential information, as they allow access to the corresponding assignment."
+				]
+			},
+			"rights": {
+				"title": "12. Rights of Data Subjects",
+				"paragraphs": [
+					"In accordance with the GDPR and applicable legislation, data subjects may exercise, where applicable, their rights of access, rectification, erasure, restriction of processing, objection and data portability.",
+					"To exercise these rights, they may contact the data controller using the email address provided in this policy.",
+					"The controller may request reasonable additional information to verify the applicant's identity and locate the relevant data.",
+					"Data subjects also have the right to lodge a complaint with a data protection supervisory authority, particularly in the Member State of their habitual residence, place of work or the place of the alleged infringement."
+				]
+			},
+			"minors": {
+				"title": "13. Minors",
+				"paragraphs": [
+					"The application may be used to organise Secret Santa activities involving people of different ages.",
+					"The application does not set a specific minimum age. However, where minors take part, organisers, parents or guardians must ensure that their data is processed appropriately and in accordance with applicable legislation.",
+					"No additional information about minors is deliberately requested beyond the data necessary to organise the draw."
+				]
+			},
+			"changes": {
+				"title": "14. Changes to This Policy",
+				"paragraphs": [
+					"The owner may amend this Privacy Policy to reflect technical, operational or legal changes.",
+					"The current version will be available on this same page and will include the date of its last update.",
+					"Users are encouraged to review this policy periodically to stay informed of any changes."
+				]
+			},
+			"contact": {
+				"title": "15. Contact",
+				"paragraphs": [
+					"For any questions relating to this Privacy Policy or to exercise data protection rights, you can contact the data controller at the following address:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
 	}
 }

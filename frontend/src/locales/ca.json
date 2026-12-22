@@ -256,5 +256,166 @@
 				"email": "arakardian@hotmail.com"
 			}
 		}
+	},
+	"privacy": {
+		"title": "Política de privacitat",
+		"subtitle": "Informació sobre com es recopilen, s'utilitzen, s'emmagatzemen i es protegeixen les dades personals en utilitzar l'aplicació.",
+		"lastUpdated": "Última actualització: 22 de desembre de 2026",
+		"sections": {
+			"responsible": {
+				"title": "1. Responsable del tractament",
+				"nameLabel": "Titular:",
+				"name": "Adria Gomez De La Cruz",
+				"addressLabel": "Adreça postal:",
+				"address": "Fronäcker 3, 71263 Weil der Stadt, Alemanya",
+				"emailLabel": "Correu electrònic:",
+				"email": "arakardian@hotmail.com",
+				"intro": "El responsable del tractament de les dades personals recollides a través d'aquesta aplicació és el seu titular, que actua com a persona física i decideix les finalitats i els mitjans del tractament.",
+				"info": "El titular també és l'únic administrador de l'aplicació i dels sortejos creats a través d'aquesta."
+			},
+			"dataCollected": {
+				"title": "2. Dades personals tractades",
+				"intro": "Per prestar el servei d'organització de sortejos d'Amic Invisible, l'aplicació pot tractar les categories de dades següents:",
+				"items": [
+					{
+						"title": "Noms o sobrenoms dels participants",
+						"description": "Els noms o sobrenoms introduïts per l'organitzador per identificar les persones que participen en un sorteig."
+					},
+					{
+						"title": "Identificadors individuals",
+						"description": "Codis únics generats per a cada participant i utilitzats per consultar la seva assignació."
+					},
+					{
+						"title": "Identificadors dels sortejos",
+						"description": "Codis o identificadors que permeten distingir i gestionar els diferents sortejos."
+					},
+					{
+						"title": "Assignacions del sorteig",
+						"description": "La relació entre cada participant i la persona a qui ha de fer un regal."
+					},
+					{
+						"title": "Estat de consulta",
+						"description": "Informació que indica si un participant ha consultat la seva assignació."
+					},
+					{
+						"title": "Dades tècniques de funcionament",
+						"description": "L'aplicació genera registres tècnics (logs) que contenen paràmetres de les peticions rebudes i les respostes enviades per l'API. No s'emmagatzemen adreces IP com a part d'aquests registres."
+					},
+					{
+						"title": "Data i hora de creació",
+						"description": "S'emmagatzema la data i l'hora en què es crea cada sorteig."
+					}
+				],
+				"closing": "L'aplicació no sol·licita directament dades com ara adreces postals, números de telèfon, documents d'identitat o adreces de correu electrònic dels participants."
+			},
+			"purposes": {
+				"title": "3. Finalitats del tractament",
+				"paragraphs": [
+					"Les dades personals s'utilitzen exclusivament per proporcionar i mantenir les funcionalitats de l'aplicació.",
+					"En particular, s'utilitzen per crear i gestionar sortejos, identificar els participants, generar i consultar les assignacions, registrar si s'ha consultat una assignació i mantenir el funcionament tècnic correcte del servei.",
+					"Els registres tècnics poden utilitzar-se per diagnosticar errors, supervisar el funcionament de l'API i detectar problemes tècnics o usos indeguts.",
+					"Les dades no s'utilitzen per enviar publicitat, elaborar perfils comercials ni enviar comunicacions promocionals."
+				]
+			},
+			"legalBasis": {
+				"title": "4. Base jurídica del tractament",
+				"paragraphs": [
+					"El tractament de les dades es basa, segons el cas, en la necessitat de prestar el servei sol·licitat per l'usuari i executar les funcionalitats de l'aplicació, d'acord amb l'article 6.1.b del Reglament general de protecció de dades (RGPD).",
+					"Determinats tractaments tècnics necessaris per garantir la seguretat, la disponibilitat i el funcionament correcte de l'aplicació poden basar-se en l'interès legítim del responsable, d'acord amb l'article 6.1.f del RGPD.",
+					"Quan sigui necessari, el tractament es durà a terme sobre la base d'altres causes de legitimació previstes en la normativa aplicable."
+				]
+			},
+			"organizer": {
+				"title": "5. Dades introduïdes per l'organitzador",
+				"paragraphs": [
+					"L'organitzador és qui introdueix els noms o sobrenoms dels participants i crea el sorteig. Per tant, s'ha d'assegurar que disposa d'una base legítima per introduir i utilitzar aquestes dades.",
+					"L'organitzador ha d'informar els participants que les seves dades s'utilitzaran per organitzar el sorteig i facilitar-los aquesta Política de privacitat.",
+					"El titular de l'aplicació no pot comprovar de manera independent l'exactitud dels noms o sobrenoms introduïts ni les circumstàncies en què s'han obtingut."
+				]
+			},
+			"access": {
+				"title": "6. Accés a les assignacions mitjançant identificador",
+				"paragraphs": [
+					"Cada participant rep un identificador individual que permet consultar la seva assignació.",
+					"Qualsevol persona que tingui accés a un identificador vàlid pot utilitzar-lo per consultar l'assignació associada a aquest identificador. Per aquest motiu, l'organitzador és responsable de distribuir els identificadors de manera confidencial i segura.",
+					"Els participants han d'evitar compartir els seus identificadors amb persones no autoritzades."
+				]
+			},
+			"storage": {
+				"title": "7. Emmagatzematge i conservació de les dades",
+				"paragraphs": [
+					"Les dades necessàries per al funcionament de l'aplicació s'emmagatzemen a la infraestructura d'Amazon Web Services (AWS), mitjançant un servidor EC2 ubicat a la regió eu-north-1 (Europe - Stockholm).",
+					"La infraestructura té un període de funcionament previst de fins a sis mesos. En finalitzar aquest període, està previst que s'elimini tota la infraestructura i, amb ella, les dades i els registres que s'hi emmagatzemen.",
+					"No s'ha previst l'eliminació individual automàtica dels sortejos en una data concreta. La conservació de les dades depèn del cicle de vida de la infraestructura.",
+					"El titular no garanteix que totes les còpies tècniques, els registres auxiliars o les possibles còpies de seguretat s'eliminin de manera immediata o simultània. Els processos d'eliminació dels proveïdors d'infraestructura poden estar subjectes als seus propis terminis i procediments."
+				]
+			},
+			"localStorage": {
+				"title": "8. Emmagatzematge local i preferències",
+				"paragraphs": [
+					"L'aplicació utilitza l'emmagatzematge local del navegador (localStorage) per recordar determinades preferències de l'usuari.",
+					"Concretament, s'hi emmagatzemen la preferència d'idioma i el tema visual seleccionat (clar o fosc).",
+					"Aquestes dades es desen al dispositiu de l'usuari i no s'utilitzen per identificar-lo ni per fer seguiment publicitari.",
+					"L'usuari pot eliminar aquestes dades des de la configuració del navegador. Si ho fa, l'aplicació podrà tornar a utilitzar els seus valors predeterminats."
+				]
+			},
+			"thirdParties": {
+				"title": "9. Proveïdors i tercers",
+				"paragraphs": [
+					"L'aplicació utilitza Amazon Web Services (AWS) com a proveïdor d'infraestructura i allotjament, concretament un servidor EC2 situat a la regió eu-north-1 (Europe - Stockholm).",
+					"AWS pot tractar dades personals en la mesura necessària per proporcionar els serveis d'infraestructura contractats, d'acord amb les seves condicions i compromisos de protecció de dades.",
+					"Les dades no es venen ni es cedeixen a tercers amb finalitats publicitàries o comercials. Tampoc no s'utilitzen serveis de publicitat ni eines d'analítica publicitària.",
+					"L'ús de proveïdors d'infraestructura pot implicar operacions tècniques de tractament de dades per compte del responsable."
+				]
+			},
+			"transfers": {
+				"title": "10. Transferències internacionals",
+				"paragraphs": [
+					"La infraestructura principal de l'aplicació està configurada a la regió eu-north-1 d'AWS, situada a Estocolm (Suècia), dins de l'Espai Econòmic Europeu.",
+					"La ubicació de la infraestructura principal no permet garantir per si sola que cap dada pugui ser tractada des d'altres països pel proveïdor o els seus subencarregats.",
+					"Quan es produeixi una transferència internacional de dades personals, s'aplicaran les garanties i els mecanismes exigits pel RGPD."
+				]
+			},
+			"security": {
+				"title": "11. Seguretat de les dades",
+				"paragraphs": [
+					"El titular adopta mesures tècniques i organitzatives raonables per protegir les dades personals davant d'accessos no autoritzats, pèrdues, alteracions o divulgacions indegudes.",
+					"No obstant això, cap sistema informàtic ni transmissió de dades a través d'Internet no pot garantir una seguretat absoluta.",
+					"Els identificadors individuals s'han de tractar com a informació confidencial, ja que permeten accedir a l'assignació corresponent."
+				]
+			},
+			"rights": {
+				"title": "12. Drets de les persones interessades",
+				"paragraphs": [
+					"D'acord amb el RGPD i la normativa aplicable, les persones interessades poden exercir, quan correspongui, els drets d'accés, rectificació, supressió, limitació del tractament, oposició i portabilitat de les seves dades.",
+					"Per exercir aquests drets, poden adreçar-se al responsable del tractament mitjançant l'adreça de correu electrònic indicada en aquesta política.",
+					"El responsable podrà sol·licitar informació addicional raonable per verificar la identitat de la persona sol·licitant i localitzar les dades corresponents.",
+					"Les persones interessades també tenen dret a presentar una reclamació davant d'una autoritat de control de protecció de dades, especialment a l'estat membre de la seva residència habitual, del seu lloc de treball o del lloc de la presumpta infracció."
+				]
+			},
+			"minors": {
+				"title": "13. Menors d'edat",
+				"paragraphs": [
+					"L'aplicació es pot utilitzar per organitzar activitats d'Amic Invisible en què participin persones de diferents edats.",
+					"L'aplicació no estableix una edat mínima específica. No obstant això, quan hi participin menors, els organitzadors, pares o tutors s'han d'assegurar que el tractament de les seves dades es duu a terme de manera adequada i d'acord amb la normativa aplicable.",
+					"No se sol·licita deliberadament informació addicional sobre els menors més enllà de les dades necessàries per organitzar el sorteig."
+				]
+			},
+			"changes": {
+				"title": "14. Modificacions d'aquesta política",
+				"paragraphs": [
+					"El titular pot modificar aquesta Política de privacitat per adaptar-la a canvis tècnics, operatius o legals.",
+					"La versió vigent estarà disponible en aquesta mateixa pàgina i inclourà la data de la seva última actualització.",
+					"Es recomana consultar periòdicament aquesta política per conèixer qualsevol modificació."
+				]
+			},
+			"contact": {
+				"title": "15. Contacte",
+				"paragraphs": [
+					"Per a qualsevol consulta relacionada amb aquesta Política de privacitat o per exercir els drets de protecció de dades, pots contactar amb el responsable del tractament a l'adreça següent:"
+				],
+				"email": "arakardian@hotmail.com"
+			}
+		}
 	}
 }
