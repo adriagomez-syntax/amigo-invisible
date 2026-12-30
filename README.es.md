@@ -31,16 +31,16 @@ Coloca las siguientes cuatro imágenes en el directorio `docs/screenshots/`:
 
 | Vista | Archivo |
 |---|---|
-| Página principal | `docs/screenshots/01-inicio.png` |
+| Página principal | `docs/screenshots/01-startseite.png` |
 | Acceso de administrador | `docs/screenshots/02-admin-login.png` |
 | Panel de administración | `docs/screenshots/03-admin-dashboard.png` |
-| Asignación personal | `docs/screenshots/04-asignacion.png` |
+| Asignación personal | `docs/screenshots/04-zuordnung.png` |
 
 <!-- Cambia los nombres de archivo si es necesario y elimina estos comentarios cuando hayas añadido las capturas. -->
-![Página principal](docs/screenshots/01-inicio.png)
+![Página principal](docs/screenshots/01-startseite.png)
 ![Acceso de administrador](docs/screenshots/02-admin-login.png)
 ![Panel de administración](docs/screenshots/03-admin-dashboard.png)
-![Asignación personal](docs/screenshots/04-asignacion.png)
+![Asignación personal](docs/screenshots/04-zuordnung.png)
 
 ## Tecnologías
 

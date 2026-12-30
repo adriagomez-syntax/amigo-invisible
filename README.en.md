@@ -31,16 +31,16 @@ Place the following four images in `docs/screenshots/`:
 
 | Screen | File |
 |---|---|
-| Home page | `docs/screenshots/01-home.png` |
+| Home page | `docs/screenshots/01-startseite.png` |
 | Admin login | `docs/screenshots/02-admin-login.png` |
 | Admin dashboard | `docs/screenshots/03-admin-dashboard.png` |
-| Personal assignment | `docs/screenshots/04-assignment.png` |
+| Personal assignment | `docs/screenshots/04-zuordnung.png` |
 
 <!-- Replace the filenames if needed and remove these comments once the screenshots have been added. -->
-![Home page](docs/screenshots/01-home.png)
+![Home page](docs/screenshots/01-startseite.png)
 ![Admin login](docs/screenshots/02-admin-login.png)
 ![Admin dashboard](docs/screenshots/03-admin-dashboard.png)
-![Personal assignment](docs/screenshots/04-assignment.png)
+![Personal assignment](docs/screenshots/04-zuordnung.png)
 
 ## Tech stack
 
