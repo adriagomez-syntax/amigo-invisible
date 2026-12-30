@@ -32,7 +32,7 @@ export default function CreatedGroupList({ list, onReset }: Props) {
 			await navigator.share({
 				title: t("admin.dashboard.sections.create.shareTitle"),
 				text: t("admin.dashboard.sections.create.shareText", { name }),
-				url,
+				url
 			})
 		} catch (error) {
 			if (error instanceof Error && error.name !== "AbortError") {
